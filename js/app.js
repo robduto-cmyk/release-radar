@@ -475,7 +475,7 @@
       if (d.type === 'tv' && d.seasons) facts.push(['Seasons', `${d.seasons} season${d.seasons === 1 ? '' : 's'}${d.episodes ? ` · ${d.episodes} episodes` : ''}`]);
       if (d.type === 'tv' && d.nextEpisode && d.nextEpisode.date) facts.push(['Next episode', `S${d.nextEpisode.season} E${d.nextEpisode.episode} · ${shortDate(d.nextEpisode.date)}`]);
       if (d.type === 'tv' && d.episodeRuntime) facts.push(['Episode length', fmtRuntime(d.episodeRuntime)]);
-      if (d.date) facts.push([d.type === 'tv' ? 'First aired' : 'TMDb release date', longDate(d.date)]);
+      if (d.date && (d.type === 'tv' || !it.date)) facts.push([d.type === 'tv' ? 'First aired' : 'Release (TMDb)', longDate(d.date)]);
       if (d.genres && d.genres.length) facts.push(['Genre', d.genres.slice(0, 3).join(', ')]);
     }
     if (it.credits) facts.push(['Credits', it.credits]);

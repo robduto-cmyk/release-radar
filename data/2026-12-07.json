@@ -14,7 +14,8 @@
     "badge": "A24",
     "date": "2026-12-11",
     "category": "theaters",
-    "meta": "Limited · Fri Dec 11"
+    "meta": "Limited · Fri Dec 11",
+    "tmdbId": 1391239
   },
   "rows": [
     {
@@ -31,7 +32,8 @@
           "badge": "A24",
           "meta": "Limited · Fri Dec 11",
           "date": "2026-12-11",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1391239
         },
         {
           "title": "Clarissa",
@@ -40,7 +42,8 @@
           "badge": "Neon",
           "meta": "Limited · Fri Dec 11 · Cannes",
           "date": "2026-12-11",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1630464
         },
         {
           "title": "The Murder of JonBenét Ramsey",
@@ -49,7 +52,8 @@
           "badge": "Netflix",
           "meta": "Limited series · Thu Dec 10",
           "date": "2026-12-10",
-          "category": "tv"
+          "category": "tv",
+          "tmdbId": 270596
         },
         {
           "title": "Only Murders in the Building",
@@ -58,7 +62,8 @@
           "badge": "Hulu",
           "meta": "Season 6 · Tue Dec 8",
           "date": "2026-12-08",
-          "category": "tv"
+          "category": "tv",
+          "tmdbId": 107113
         },
         {
           "title": "The Odyssey",
@@ -67,7 +72,8 @@
           "badge": "Universal",
           "meta": "IMAX re-release · Fri Dec 11",
           "date": "2026-12-11",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1368337
         }
       ]
     },
@@ -84,7 +90,8 @@
           "year": 2026,
           "badge": "Angel Studios",
           "meta": "Wide · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1408207
         },
         {
           "title": "George Michael: The Faith Tour",
@@ -92,7 +99,8 @@
           "year": 2026,
           "badge": "Bleecker Street",
           "meta": "Wide · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1649403
         },
         {
           "title": "Elsinore",
@@ -100,7 +108,8 @@
           "year": 2026,
           "badge": "Focus",
           "meta": "Expands wide · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1599230
         },
         {
           "title": "The Odyssey",
@@ -108,7 +117,8 @@
           "year": 2026,
           "badge": "Universal",
           "meta": "IMAX & 70mm re-release · Fri",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1368337
         },
         {
           "title": "Project Hail Mary",
@@ -116,7 +126,8 @@
           "year": 2026,
           "badge": "Amazon MGM",
           "meta": "IMAX & 70mm re-release · Fri",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 687163
         }
       ]
     },
@@ -133,7 +144,8 @@
           "year": 2026,
           "badge": "A24",
           "meta": "Limited · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1391239
         },
         {
           "title": "Clarissa",
@@ -141,42 +153,48 @@
           "year": 2026,
           "badge": "Neon",
           "meta": "Oscar-qualifying run · Fri",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1630464
         },
         {
           "title": "Bunker",
           "type": "movie",
           "year": 2026,
           "badge": "Sony Pictures Classics",
-          "meta": "Oscar-qualifying run"
+          "meta": "Oscar-qualifying run",
+          "tmdbId": 1473784
         },
         {
           "title": "Rose",
           "type": "movie",
           "year": 2026,
           "badge": "MUBI",
-          "meta": "Limited release"
+          "meta": "Limited release",
+          "tmdbId": 1176962
         },
         {
           "title": "Ink",
           "type": "movie",
           "year": 2026,
           "badge": "Netflix",
-          "meta": "Limited release"
+          "meta": "Limited release",
+          "tmdbId": 1532610
         },
         {
           "title": "Killing Castro",
           "type": "movie",
           "year": 2026,
           "badge": "Lionsgate",
-          "meta": "Limited release"
+          "meta": "Limited release",
+          "tmdbId": 1213643
         },
         {
           "title": "As Good as Dead 2",
           "type": "movie",
           "year": 2026,
           "badge": "Samuel Goldwyn",
-          "meta": "Limited release"
+          "meta": "Limited release",
+          "tmdbId": 1824565
         }
       ]
     },
@@ -193,7 +211,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Netflix · Mon Dec 7",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "tmdbId": 1455079
         },
         {
           "title": "The Baddest Speechwriter of All",
@@ -201,7 +220,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Documentary · Tue Dec 8",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "tmdbId": 1601652
         },
         {
           "title": "Permafrost",
@@ -209,7 +229,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Netflix · Thu Dec 10",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "tmdbId": 1625106
         },
         {
           "title": "Bad Day",
@@ -217,7 +238,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Netflix · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1515392
         },
         {
           "title": "In Waves",
@@ -225,7 +247,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Netflix · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 947502
         },
         {
           "title": "Proxies",
@@ -233,7 +256,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Netflix · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1623160
         },
         {
           "title": "Jean-Michel Basquiat",
@@ -241,7 +265,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Documentary · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1158642
         },
         {
           "title": "Practical Magic 2",
@@ -249,7 +274,8 @@
           "year": 2026,
           "badge": "HBO Max",
           "meta": "HBO Max · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1302904
         },
         {
           "title": "the eternal sunshine tour",
@@ -257,7 +283,8 @@
           "year": 2026,
           "badge": "Peacock",
           "meta": "Concert film · Sat Dec 12",
-          "date": "2026-12-12"
+          "date": "2026-12-12",
+          "tmdbId": 1841136
         }
       ]
     },
@@ -274,7 +301,8 @@
           "year": 2026,
           "badge": "Sundance Now",
           "meta": "Sundance Now · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1398655
         },
         {
           "title": "Just Play Dead",
@@ -282,7 +310,8 @@
           "year": 2026,
           "badge": "Hulu",
           "meta": "Hulu · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 1480574
         }
       ]
     },
@@ -299,7 +328,8 @@
           "year": 2026,
           "badge": "HBO",
           "meta": "New season · Mon Dec 7",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "tmdbId": 72748
         },
         {
           "title": "Only Murders in the Building",
@@ -307,7 +337,8 @@
           "year": 2026,
           "badge": "Hulu",
           "meta": "Season 6 · Tue Dec 8",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "tmdbId": 107113
         },
         {
           "title": "The Elite: Army Rangers",
@@ -315,7 +346,8 @@
           "year": 2026,
           "badge": "Paramount+",
           "meta": "Premiere · Tue Dec 8",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "tmdbId": 341792
         },
         {
           "title": "Maxton Hall",
@@ -323,7 +355,8 @@
           "year": 2026,
           "badge": "Prime Video",
           "meta": "Season 3 · Wed Dec 9",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "tmdbId": 250670
         },
         {
           "title": "The Murder of JonBenét Ramsey",
@@ -331,7 +364,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Limited series · Thu Dec 10",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "tmdbId": 270596
         },
         {
           "title": "Mix Tape",
@@ -339,7 +373,8 @@
           "year": 2026,
           "badge": "AMC+",
           "meta": "Premiere · Thu Dec 10",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "tmdbId": 286056
         },
         {
           "title": "The Game Awards",
@@ -347,7 +382,8 @@
           "year": 2026,
           "badge": "Disney+",
           "meta": "Live · Thu Dec 10",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "tmdbId": 203296
         },
         {
           "title": "Timberlake",
@@ -355,7 +391,8 @@
           "year": 2026,
           "badge": "Apple TV",
           "meta": "2 episodes · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 343253
         },
         {
           "title": "Tantara",
@@ -363,7 +400,8 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Part 1 · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 256726
         },
         {
           "title": "Percy Jackson and the Olympians",
@@ -371,7 +409,8 @@
           "year": 2026,
           "badge": "Disney+",
           "meta": "Season 3 finale · Fri Dec 11",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "tmdbId": 103540
         }
       ]
     },
@@ -392,7 +431,8 @@
           "badge": "Disney",
           "meta": "In theaters Fri Dec 18",
           "date": "2026-12-18",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1003596
         },
         {
           "title": "Dune: Part Three",
@@ -401,7 +441,8 @@
           "badge": "Warner Bros.",
           "meta": "In theaters Fri Dec 18",
           "date": "2026-12-18",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1170608
         },
         {
           "title": "Jumanji: Open World",
@@ -410,7 +451,8 @@
           "badge": "Sony",
           "meta": "In theaters Fri Dec 25",
           "date": "2026-12-25",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1260649
         },
         {
           "title": "Harry Potter",
@@ -419,7 +461,8 @@
           "badge": "HBO Max",
           "meta": "Series premiere · Fri Dec 25",
           "date": "2026-12-25",
-          "category": "tv"
+          "category": "tv",
+          "tmdbId": 224377
         },
         {
           "title": "Artificial",
@@ -428,7 +471,8 @@
           "badge": "Neon",
           "meta": "Limited · Fri Dec 25",
           "date": "2026-12-25",
-          "category": "theaters"
+          "category": "theaters",
+          "tmdbId": 1492198
         }
       ]
     }

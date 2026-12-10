@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "label": "November 2026",
-  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "note": "Seeded from memory, then checked against TMDb's US theatrical release dates on 2026-12-10. Dates can still move.",
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -11,7 +11,8 @@
       "meta": "In theaters · Fri Nov 20",
       "date": "2026-11-20",
       "category": "theaters",
-      "highlight": true
+      "highlight": true,
+      "tmdbId": 1300968
     },
     {
       "title": "Hexed",
@@ -21,7 +22,8 @@
       "meta": "In theaters · Wed Nov 25",
       "date": "2026-11-25",
       "category": "theaters",
-      "highlight": true
+      "highlight": true,
+      "tmdbId": 1538497
     }
   ]
 }

@@ -9,8 +9,6 @@ It's a static site: `index.html`, two small JS files, a stylesheet and a `data/`
 | ![Home on a phone](docs/screenshot-phone-home.png) | ![Home on desktop](docs/screenshot-desktop-home.png) |
 | ![Year view on a phone](docs/screenshot-phone-year.png) | ![Year view on desktop](docs/screenshot-desktop-year.png) |
 
-*(The screenshots were taken without a TMDb token, so they show the colour fallback cards instead of posters.)*
-
 ## What's in it
 
 - **Home:** this week's hero pick, horizontally scrolling poster rows, and **Everything this month**, which lists every title in the current month, grouped by week.
@@ -113,7 +111,7 @@ Some ways to do that:
 | `meta` | – | The one line under the title. |
 | `date` | – | `YYYY-MM-DD`. Places the item in Calendar, the month view, the Year view and Radar. Items without a date show under "Sometime this week". |
 | `category` | – | `theaters`, `streaming` or `tv`. Only needed in rows whose `tabs` aren't a single category, such as Top picks and On the radar. Otherwise it comes from the row. |
-| `tmdbId` | – | Pins the exact TMDb match. Use it for generic titles like "Ink", "Rose", "Bunker" or "Bad Day". Find the number in the title's TMDb URL, e.g. `themoviedb.org/movie/12345-ink` → `12345`. After adding one, use Settings → **Clear poster cache**. |
+| `tmdbId` | – | Pins the exact TMDb match (every seeded title already has one). Use it for generic titles like "Ink", "Rose", "Bunker" or "Bad Day". Find the number in the title's TMDb URL, e.g. `themoviedb.org/movie/12345-ink` → `12345`. After adding one, use Settings → **Clear poster cache**. |
 | `firstAirYear` | – | TV only. Filters the TV search to series that first aired that year. |
 | `highlight` | – | `true` puts the item in its month's poster strip on the Year page. |
 
@@ -136,7 +134,7 @@ Use these for titles outside the weeks you've added, such as big releases earlie
 
 **How months are built:** a month's page, the Year page and "Everything this month" all merge every week file plus every month file, then keep the items dated in that month. Titles you add to a week appear in its month automatically, and a dated "On the radar" item lands in the right month.
 
-> The month files for January–November 2026 were seeded from memory of announced release dates as of mid-2026, and are theatrical only. Dates move, so check them and add streaming or TV titles you care about.
+> The month files for January–November 2026 hold big theatrical releases only. Their dates were checked against TMDb's US theatrical dates on Dec 10, 2026. Add the streaming or TV titles you care about.
 
 ### `data/index.json`
 

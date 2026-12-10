@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
   "label": "January 2026",
-  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "note": "Seeded from memory, then checked against TMDb's US theatrical release dates on 2026-12-10. Dates can still move.",
   "items": [
     {
       "title": "Greenland 2: Migration",
@@ -11,7 +11,8 @@
       "meta": "In theaters · Fri Jan 9",
       "date": "2026-01-09",
       "category": "theaters",
-      "highlight": true
+      "highlight": true,
+      "tmdbId": 840464
     },
     {
       "title": "Primate",
@@ -21,7 +22,8 @@
       "meta": "In theaters · Fri Jan 9",
       "date": "2026-01-09",
       "category": "theaters",
-      "highlight": true
+      "highlight": true,
+      "tmdbId": 1315303
     },
     {
       "title": "28 Years Later: The Bone Temple",
@@ -31,7 +33,8 @@
       "meta": "In theaters · Fri Jan 16",
       "date": "2026-01-16",
       "category": "theaters",
-      "highlight": true
+      "highlight": true,
+      "tmdbId": 1272837
     },
     {
       "title": "Send Help",
@@ -40,7 +43,8 @@
       "badge": "20th Century",
       "meta": "In theaters · Fri Jan 30",
       "date": "2026-01-30",
-      "category": "theaters"
+      "category": "theaters",
+      "tmdbId": 1198994
     }
   ]
 }

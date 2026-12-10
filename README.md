@@ -43,9 +43,11 @@ Use one of these:
 
 If both are set, `config.local.js` wins.
 
-## 3. Run it locally
+## 3. Open it
 
-The browser won't load the JSON data from a `file://` page, so serve the folder:
+**Quickest:** double-click `index.html`. It works straight from the folder, as long as `index.html` stays next to the `css/`, `js/` and `data/` folders. It reads its data from `data/bundle.js`, which `npm run index` and `npm run new-week` rebuild. If you edit a JSON file by hand, run `npm run index` afterwards so the double-click version picks up the change.
+
+**Or serve it** (needed to open it from your iPhone):
 
 ```sh
 npm start              # same as: npx serve . -l 3000
@@ -170,6 +172,7 @@ js/tmdb.js            TMDb search/details, image URLs, localStorage cache
 js/app.js             data loading, views, watchlist, settings, search
 config.example.js     copy to config.local.js (git-ignored) for your token
 data/index.json       manifest of week + month files
+data/bundle.js        generated copy of all data (for double-click opening)
 data/2026-12-07.json  a week
 data/months/*.json    optional month files
 scripts/              new-week + index helpers (Node 18+)

@@ -82,10 +82,32 @@
   const reg = it => { const id = 'i' + (++regSeq); registry.set(id, it); return id; };
 
   // ---------------------------------------------------------------- data loading
+  // data/bundle.js holds a copy of every JSON file (written by `npm run index`), so the app
+  // also works when index.html is opened by double-click, where browsers block fetch().
+  function fromBundle(url) {
+    const b = window.RELEASE_RADAR_BUNDLE;
+    if (!b) return undefined;
+    let m;
+    if (url === 'data/index.json') return b.index;
+    if ((m = url.match(/^data\/months\/(\d{4}-\d{2})\.json$/))) return b.months[m[1]];
+    if ((m = url.match(/^data\/(\d{4}-\d{2}-\d{2})\.json$/))) return b.weeks[m[1]];
+    return undefined;
+  }
   async function getJSON(url) {
-    const res = await fetch(url, { cache: 'no-cache' });
-    if (!res.ok) throw new Error(`${url} → ${res.status}`);
-    return res.json();
+    if (location.protocol === 'file:') {
+      const d = fromBundle(url);
+      if (d) return JSON.parse(JSON.stringify(d));
+      throw new Error(`${url} isn't in data/bundle.js — run npm run index`);
+    }
+    try {
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) throw new Error(`${url} → ${res.status}`);
+      return await res.json();
+    } catch (e) {
+      const d = fromBundle(url);
+      if (d) return JSON.parse(JSON.stringify(d));
+      throw e;
+    }
   }
   function loadWeek(id) {
     if (!state.weekFiles.has(id)) {
@@ -717,7 +739,7 @@
       state.index = await getJSON('data/index.json');
     } catch (e) {
       $('#view').innerHTML = `<div class="wrap"><div class="empty"><strong>Couldn't load data/index.json</strong>
-        Open the app through a local web server (for example <code>npx serve</code>) rather than double-clicking index.html. See the README.</div></div>`;
+        Make sure the whole release-radar folder is unzipped (index.html needs the data, js and css folders next to it), then run <code>npm run index</code>. See the README.</div></div>`;
       return;
     }
     state.index.weeks = (state.index.weeks || []).slice().sort().reverse();

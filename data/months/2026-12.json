@@ -203,6 +203,16 @@
       "tmdbId": 1732479
     },
     {
+      "title": "Above the Below",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1198746
+    },
+    {
       "title": "Clayface",
       "type": "movie",
       "year": 2026,

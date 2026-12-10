@@ -136,7 +136,7 @@ Use these for titles outside the weeks you've added, such as big releases earlie
 
 **How months are built:** a month's page, the Year page and "Everything this month" all merge every week file plus every month file, then keep the items dated in that month. Titles you add to a week appear in its month automatically, and a dated "On the radar" item lands in the right month.
 
-> The month files for January–November 2026 hold big theatrical releases only. Their dates were checked against TMDb's US theatrical dates on Dec 10, 2026. Add the streaming or TV titles you care about.
+> `data/months/2026-12.json` fills in December around the week files (Dec 1–6, extra titles in the week of Dec 7, and Dec 14–31) from TMDb's US release dates. The month files for January–November 2026 hold big theatrical releases only. Their dates were checked against TMDb's US theatrical dates on Dec 10, 2026. Add the streaming or TV titles you care about.
 
 ### `data/index.json`
 

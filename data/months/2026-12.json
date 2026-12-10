@@ -1,0 +1,407 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "note": "Built from TMDb's US release dates on 2026-12-10, alongside the week files. Titles already in a week file are left out here.",
+  "items": [
+    {
+      "title": "Whalefall",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 1",
+      "date": "2026-12-01",
+      "category": "streaming",
+      "tmdbId": 1255833
+    },
+    {
+      "title": "Street Fighter",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 1",
+      "date": "2026-12-01",
+      "category": "streaming",
+      "tmdbId": 1153576
+    },
+    {
+      "title": "Trinity",
+      "type": "tv",
+      "badge": "Netflix",
+      "meta": "Series premiere · Tue Dec 1",
+      "date": "2026-12-01",
+      "category": "tv",
+      "tmdbId": 294607
+    },
+    {
+      "title": "Bad Monkey",
+      "type": "tv",
+      "badge": "Apple TV",
+      "meta": "Season 2 · Tue Dec 1",
+      "date": "2026-12-01",
+      "category": "tv",
+      "tmdbId": 130853
+    },
+    {
+      "title": "The Man with the Bag",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Prime Video",
+      "meta": "Prime Video · Wed Dec 2",
+      "date": "2026-12-02",
+      "category": "streaming",
+      "tmdbId": 1137888
+    },
+    {
+      "title": "In a Holidaze",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Netflix",
+      "meta": "Netflix · Wed Dec 2",
+      "date": "2026-12-02",
+      "category": "streaming",
+      "tmdbId": 1588626
+    },
+    {
+      "title": "The Dog Stars",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Hulu",
+      "meta": "Hulu · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "tmdbId": 1384216
+    },
+    {
+      "title": "By Any Means",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Paramount+",
+      "meta": "Paramount+ · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "tmdbId": 1380417
+    },
+    {
+      "title": "Fraggle Rock: A Holiday Gift",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Apple TV",
+      "meta": "Holiday special · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "tmdbId": 1801852
+    },
+    {
+      "title": "Violent Night 2",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Universal",
+      "meta": "Wide · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1078446,
+      "highlight": true
+    },
+    {
+      "title": "Behemoth!",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Searchlight",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1452168
+    },
+    {
+      "title": "The Gallerist",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1379537
+    },
+    {
+      "title": "Josephine",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1299329
+    },
+    {
+      "title": "Ray Gunn",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 940009
+    },
+    {
+      "title": "A Long Winter",
+      "type": "movie",
+      "year": 2026,
+      "badge": "MUBI",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1534221
+    },
+    {
+      "title": "Eternal Return",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1125822
+    },
+    {
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Disney+",
+      "meta": "Disney+ · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1519780
+    },
+    {
+      "title": "Sense and Sensibility",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Peacock",
+      "meta": "Peacock · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1503762
+    },
+    {
+      "title": "One Night Only",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Peacock",
+      "meta": "Peacock · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1433367
+    },
+    {
+      "title": "14th",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Netflix",
+      "meta": "Netflix · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1732479
+    },
+    {
+      "title": "Clayface",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 8",
+      "date": "2026-12-08",
+      "category": "streaming",
+      "tmdbId": 1400940
+    },
+    {
+      "title": "Wildwood",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 8",
+      "date": "2026-12-08",
+      "category": "streaming",
+      "tmdbId": 791523
+    },
+    {
+      "title": "How to Rob a Bank",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 8",
+      "date": "2026-12-08",
+      "category": "streaming",
+      "tmdbId": 1437511
+    },
+    {
+      "title": "Klara and the Sun",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 8",
+      "date": "2026-12-08",
+      "category": "streaming",
+      "tmdbId": 858035
+    },
+    {
+      "title": "Godzilla Minus Zero",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Toho",
+      "meta": "Wide · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "tmdbId": 1381071,
+      "highlight": true
+    },
+    {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Netflix",
+      "meta": "Limited · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "tmdbId": 1457866
+    },
+    {
+      "title": "Girls Like Girls",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Peacock",
+      "meta": "Peacock · Mon Dec 14",
+      "date": "2026-12-14",
+      "category": "streaming",
+      "tmdbId": 1397485
+    },
+    {
+      "title": "I Play Rocky",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 15",
+      "date": "2026-12-15",
+      "category": "streaming",
+      "tmdbId": 1286656
+    },
+    {
+      "title": "Passenger",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Paramount+",
+      "meta": "Paramount+ · Mon Dec 21",
+      "date": "2026-12-21",
+      "category": "streaming",
+      "tmdbId": 1368314
+    },
+    {
+      "title": "The Cat in the Hat",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 22",
+      "date": "2026-12-22",
+      "category": "streaming",
+      "tmdbId": 1117898
+    },
+    {
+      "title": "Onslaught",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 22",
+      "date": "2026-12-22",
+      "category": "streaming",
+      "tmdbId": 1284046
+    },
+    {
+      "title": "The Angry Birds Movie 3",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "Wide · Wed Dec 23",
+      "date": "2026-12-23",
+      "category": "theaters",
+      "tmdbId": 1300926
+    },
+    {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Netflix",
+      "meta": "Netflix · Wed Dec 23",
+      "date": "2026-12-23",
+      "category": "streaming",
+      "tmdbId": 1457866
+    },
+    {
+      "title": "Emily in Paris",
+      "type": "tv",
+      "badge": "Netflix",
+      "meta": "Season 6 · Thu Dec 24",
+      "date": "2026-12-24",
+      "category": "tv",
+      "tmdbId": 82596
+    },
+    {
+      "title": "Heart of the Beast",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Thu Dec 24",
+      "date": "2026-12-24",
+      "category": "streaming",
+      "tmdbId": 1263337
+    },
+    {
+      "title": "Werwulf",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "Wide · Fri Dec 25",
+      "date": "2026-12-25",
+      "category": "theaters",
+      "tmdbId": 1421903,
+      "highlight": true
+    },
+    {
+      "title": "Mr. Irrelevant",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "Wide · Fri Dec 25",
+      "date": "2026-12-25",
+      "category": "theaters",
+      "tmdbId": 1372443
+    },
+    {
+      "title": "Coward",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 25",
+      "date": "2026-12-25",
+      "category": "theaters",
+      "tmdbId": 1437981
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 29",
+      "date": "2026-12-29",
+      "category": "streaming",
+      "tmdbId": 969681
+    },
+    {
+      "title": "Digger",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 29",
+      "date": "2026-12-29",
+      "category": "streaming",
+      "tmdbId": 1248832
+    }
+  ]
+}

@@ -432,7 +432,8 @@
           "meta": "In theaters Fri Dec 18",
           "date": "2026-12-18",
           "category": "theaters",
-          "tmdbId": 1003596
+          "tmdbId": 1003596,
+          "highlight": true
         },
         {
           "title": "Dune: Part Three",
@@ -442,7 +443,8 @@
           "meta": "In theaters Fri Dec 18",
           "date": "2026-12-18",
           "category": "theaters",
-          "tmdbId": 1170608
+          "tmdbId": 1170608,
+          "highlight": true
         },
         {
           "title": "Jumanji: Open World",

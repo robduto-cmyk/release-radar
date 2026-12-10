@@ -1,0 +1,37 @@
+{
+  "month": "2026-06",
+  "label": "June 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "Masters of the Universe",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Amazon MGM",
+      "meta": "In theaters · Fri Jun 5",
+      "date": "2026-06-05",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Toy Story 5",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Pixar",
+      "meta": "In theaters · Fri Jun 19",
+      "date": "2026-06-19",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Supergirl",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Warner Bros.",
+      "meta": "In theaters · Fri Jun 26",
+      "date": "2026-06-26",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

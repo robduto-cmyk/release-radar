@@ -1,0 +1,17 @@
+{
+  "month": "2026-08",
+  "label": "August 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "Coyote vs. Acme",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Ketchup Entertainment",
+      "meta": "In theaters · Fri Aug 28",
+      "date": "2026-08-28",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

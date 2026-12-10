@@ -1,0 +1,37 @@
+{
+  "month": "2026-05",
+  "label": "May 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "The Devil Wears Prada 2",
+      "type": "movie",
+      "year": 2026,
+      "badge": "20th Century",
+      "meta": "In theaters · Fri May 1",
+      "date": "2026-05-01",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Mortal Kombat II",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Warner Bros.",
+      "meta": "In theaters · Fri May 15",
+      "date": "2026-05-15",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "The Mandalorian and Grogu",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Disney",
+      "meta": "In theaters · Fri May 22",
+      "date": "2026-05-22",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

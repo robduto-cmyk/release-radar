@@ -1,0 +1,27 @@
+{
+  "month": "2026-11",
+  "label": "November 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Lionsgate",
+      "meta": "In theaters · Fri Nov 20",
+      "date": "2026-11-20",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Hexed",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Disney",
+      "meta": "In theaters · Wed Nov 25",
+      "date": "2026-11-25",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

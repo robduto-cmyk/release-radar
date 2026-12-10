@@ -1,0 +1,37 @@
+{
+  "month": "2026-03",
+  "label": "March 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "The Bride!",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Warner Bros.",
+      "meta": "In theaters · Fri Mar 6",
+      "date": "2026-03-06",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Hoppers",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Pixar",
+      "meta": "In theaters · Fri Mar 6",
+      "date": "2026-03-06",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Project Hail Mary",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Amazon MGM",
+      "meta": "In theaters · Fri Mar 20",
+      "date": "2026-03-20",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

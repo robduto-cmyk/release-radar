@@ -1,0 +1,27 @@
+{
+  "month": "2026-04",
+  "label": "April 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "The Super Mario Galaxy Movie",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Universal",
+      "meta": "In theaters · Wed Apr 1",
+      "date": "2026-04-01",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Michael",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Lionsgate",
+      "meta": "In theaters · Fri Apr 24",
+      "date": "2026-04-24",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

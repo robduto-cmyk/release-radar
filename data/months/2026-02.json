@@ -1,0 +1,46 @@
+{
+  "month": "2026-02",
+  "label": "February 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "Wuthering Heights",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Warner Bros.",
+      "meta": "In theaters · Fri Feb 13",
+      "date": "2026-02-13",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "GOAT",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Sony Pictures Animation",
+      "meta": "In theaters · Fri Feb 13",
+      "date": "2026-02-13",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Crime 101",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Amazon MGM",
+      "meta": "In theaters · Fri Feb 13",
+      "date": "2026-02-13",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Scream 7",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Paramount",
+      "meta": "In theaters · Fri Feb 27",
+      "date": "2026-02-27",
+      "category": "theaters"
+    }
+  ]
+}

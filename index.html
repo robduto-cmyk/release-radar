@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0B0F">
+  <meta name="color-scheme" content="dark">
+  <title>ReleaseRadar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://image.tmdb.org">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <div class="topbar-row">
+        <a class="wordmark" href="#/home" aria-label="ReleaseRadar home">Release<span>Radar</span></a>
+        <div class="topbar-actions">
+          <button class="icon-btn" type="button" id="searchBtn" aria-label="Search titles">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </button>
+          <button class="icon-btn" type="button" id="settingsBtn" aria-label="Settings">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="week-picker" id="weekPicker">
+        <label class="sr-only" for="weekSelect">Choose a week</label>
+        <select id="weekSelect"></select>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+      <div class="tabs" id="tabs" role="group" aria-label="Filter releases"></div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view" aria-live="off"></div>
+  </main>
+
+  <footer class="attribution">
+    <div class="wrap">
+      <a href="https://www.themoviedb.org/" target="_blank" rel="noopener" class="tmdb-logo-link">
+        <img src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" alt="TMDB" width="96" height="12">
+      </a>
+      <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      <p class="fine">ReleaseRadar is a personal, non-commercial project.</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Main">
+    <ul>
+      <li><a href="#/home" data-nav="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>Home</a></li>
+      <li><a href="#/calendar" data-nav="calendar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendar</a></li>
+      <li><a href="#/year" data-nav="year">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Year</a></li>
+      <li><a href="#/watchlist" data-nav="watchlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Watchlist</a></li>
+      <li><a href="#/radar" data-nav="radar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Radar</a></li>
+    </ul>
+  </nav>
+
+  <!-- Details sheet -->
+  <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+    <div class="sheet-inner">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <button class="icon-btn sheet-close" type="button" data-close aria-label="Close details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="sheetBody"></div>
+    </div>
+  </dialog>
+
+  <!-- Settings -->
+  <dialog class="sheet" id="settings" aria-labelledby="settingsTitle">
+    <div class="sheet-inner pad">
+      <button class="icon-btn sheet-close" type="button" data-close aria-label="Close settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <h2 id="settingsTitle" class="sheet-title">Settings</h2>
+      <label class="field-label" for="tokenInput">TMDb API Read Access Token</label>
+      <input class="field" id="tokenInput" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="eyJhbGciOi…">
+      <p class="hint">On themoviedb.org, open Settings → API and copy the long <strong>API Read Access Token</strong> (not the short API key). It's saved only in this browser.</p>
+      <p class="status" id="tokenStatus" role="status"></p>
+      <div class="btn-row wrap-row">
+        <button class="btn btn-primary" type="button" id="saveToken">Save token</button>
+        <button class="btn btn-ghost" type="button" id="removeToken">Remove</button>
+      </div>
+      <hr>
+      <h3 class="sub-title">Poster cache</h3>
+      <p class="hint">TMDb lookups are cached in this browser. Clear the cache after changing a <code>tmdbId</code> in the data.</p>
+      <button class="btn btn-ghost" type="button" id="clearCache">Clear poster cache</button>
+    </div>
+  </dialog>
+
+  <!-- Search -->
+  <dialog class="sheet search-sheet" id="search" aria-labelledby="searchTitle">
+    <div class="sheet-inner pad">
+      <button class="icon-btn sheet-close" type="button" data-close aria-label="Close search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <h2 id="searchTitle" class="sheet-title">Search</h2>
+      <label class="sr-only" for="searchInput">Search titles, studios and services</label>
+      <input class="field" id="searchInput" type="search" placeholder="Title, studio or service" autocomplete="off">
+      <p class="sr-only" id="searchCount" role="status"></p>
+      <div id="searchResults" class="list"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/tmdb.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Secrets: never commit your TMDb token
+config.local.js
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+node_modules/

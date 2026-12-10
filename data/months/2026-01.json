@@ -1,0 +1,46 @@
+{
+  "month": "2026-01",
+  "label": "January 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "Greenland 2: Migration",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Lionsgate",
+      "meta": "In theaters · Fri Jan 9",
+      "date": "2026-01-09",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Primate",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Paramount",
+      "meta": "In theaters · Fri Jan 9",
+      "date": "2026-01-09",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "28 Years Later: The Bone Temple",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Sony",
+      "meta": "In theaters · Fri Jan 16",
+      "date": "2026-01-16",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Send Help",
+      "type": "movie",
+      "year": 2026,
+      "badge": "20th Century",
+      "meta": "In theaters · Fri Jan 30",
+      "date": "2026-01-30",
+      "category": "theaters"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "month": "2026-09",
+  "label": "September 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "Clayface",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Warner Bros.",
+      "meta": "In theaters · Fri Sep 11",
+      "date": "2026-09-11",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Practical Magic 2",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Warner Bros.",
+      "meta": "In theaters · Fri Sep 18",
+      "date": "2026-09-18",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Resident Evil",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Sony",
+      "meta": "In theaters · Fri Sep 18",
+      "date": "2026-09-18",
+      "category": "theaters",
+      "highlight": true
+    }
+  ]
+}

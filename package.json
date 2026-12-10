@@ -1,0 +1,13 @@
+{
+  "name": "release-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal streaming-style view of each week's new movie and TV releases, with TMDb posters.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "new-week": "node scripts/new-week.mjs",
+    "index": "node scripts/build-index.mjs"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,46 @@
+{
+  "month": "2026-07",
+  "label": "July 2026",
+  "note": "Seeded from memory as of mid-2026. Dates can move, so check them before relying on this file.",
+  "items": [
+    {
+      "title": "Minions 3",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Universal",
+      "meta": "In theaters · Wed Jul 1",
+      "date": "2026-07-01",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Moana",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Disney",
+      "meta": "In theaters · Fri Jul 10",
+      "date": "2026-07-10",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "The Odyssey",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Universal",
+      "meta": "In theaters · Fri Jul 17",
+      "date": "2026-07-17",
+      "category": "theaters",
+      "highlight": true
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Sony",
+      "meta": "In theaters · Fri Jul 31",
+      "date": "2026-07-31",
+      "category": "theaters"
+    }
+  ]
+}

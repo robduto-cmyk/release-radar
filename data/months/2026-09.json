@@ -12,7 +12,13 @@
       "date": "2026-09-11",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1302904
+      "tmdbId": 1302904,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "lang": "en"
     },
     {
       "title": "Resident Evil",
@@ -23,7 +29,13 @@
       "date": "2026-09-18",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1423191
+      "tmdbId": 1423191,
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "lang": "en"
     }
   ]
 }

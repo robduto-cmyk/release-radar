@@ -20,6 +20,9 @@
     weekId: null,
     week: null,
     tab: 'all',
+    groupBy: (() => { try { return localStorage.getItem('rr:groupBy') || 'category'; } catch { return 'category'; } })(),
+    genre: '',
+    redrawMonth: null,
     route: 'home',
     renderId: 0,
     weekFiles: new Map(),   // id -> Promise<week json>
@@ -268,17 +271,108 @@
       .map(([wk, list]) => ({ wk, label: wk === 'tba' ? 'Date to be announced' : weekRange(wk), items: list }));
   }
 
-  function countChips(items) {
-    const c = { theaters: 0, streaming: 0, tv: 0 };
-    items.forEach(it => { if (c[it.category] != null) c[it.category]++; });
-    return `<div class="chips">${Object.entries(c).map(([k, n]) => `<span class="chip"><b>${n}</b> ${CAT_LABEL[k]}</span>`).join('')}</div>`;
+  // ---------------------------------------------------------------- browse categories
+  // Finer-grained groups inside Theaters / Streaming / TV, in the order they appear.
+  const GROUPS = [
+    { key: 'wide', label: 'Wide in theaters', cat: 'theaters' },
+    { key: 'limited', label: 'Limited & festival', cat: 'theaters' },
+    { key: 'international', label: 'International cinema', cat: 'theaters' },
+    { key: 'event', label: 'Events, concerts & re-releases', cat: 'theaters' },
+    { key: 'streaming', label: 'New on streaming', cat: 'streaming' },
+    { key: 'digital', label: 'Rent or buy at home', cat: 'streaming' },
+    { key: 'premiere', label: 'New series', cat: 'tv' },
+    { key: 'season', label: 'New seasons & finales', cat: 'tv' },
+    { key: 'special', label: 'Specials & live TV', cat: 'tv' },
+  ];
+  const GROUP_BY_KEY = Object.fromEntries(GROUPS.map(g => [g.key, g]));
+
+  /** An item's browse group. Uses `format` from the data if set, otherwise reads meta/badge. */
+  function groupKeyOf(it) {
+    const m = `${it.meta || ''} ${it.badge || ''}`.toLowerCase();
+    let f = it.format;
+    if (!f || !GROUP_BY_KEY[f]) {
+      if (it.category === 'theaters') {
+        f = /re-?release|imax|70mm|concert|event/.test(m) ? 'event'
+          : /limited|oscar|festival/.test(m) ? 'limited' : 'wide';
+      } else if (it.category === 'streaming') {
+        f = /digital|rent|buy/.test(m) ? 'digital' : 'streaming';
+      } else {
+        f = /season|\bs\d+\b|finale/.test(m) ? 'season' : /\blive\b|special|awards/.test(m) ? 'special' : 'premiere';
+      }
+    }
+    // non-English films in theaters get their own shelf
+    if (it.category === 'theaters' && f !== 'event' && it.lang && it.lang !== 'en') f = 'international';
+    return f;
   }
 
-  function monthGroupsHTML(items) {
-    return groupByWeek(items).map(g => `<section class="group">
-      <h3 class="group-title">${esc(g.label)}<span class="count">${g.items.length} title${g.items.length === 1 ? '' : 's'}</span></h3>
+  function serviceOf(it) {
+    if (it.category === 'theaters') return 'In theaters';
+    if (groupKeyOf(it) === 'digital') return 'Rent or buy';
+    const b = it.badge || 'Other';
+    return ({ HBO: 'HBO Max', 'Apple TV+': 'Apple TV', 'Disney Plus': 'Disney+' })[b] || b;
+  }
+
+  const genresOf = it => it.genres || [];
+
+  /** [{key, label, items}] for the chosen grouping. */
+  function groupItems(items, by) {
+    if (by === 'week') {
+      return groupByWeek(items).map(g => ({ key: 'w-' + g.wk, label: g.label, items: g.items }));
+    }
+    if (by === 'service') {
+      const map = new Map();
+      items.forEach(it => { const k = serviceOf(it); if (!map.has(k)) map.set(k, []); map.get(k).push(it); });
+      return [...map.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
+        .map(([k, list]) => ({ key: 's-' + k.toLowerCase().replace(/[^a-z0-9]+/g, '-'), label: k, items: list }));
+    }
+    return GROUPS.map(g => ({ key: g.key, label: g.label, items: items.filter(it => groupKeyOf(it) === g.key) }))
+      .filter(g => g.items.length);
+  }
+
+  const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+
+  function groupsHTML(groups) {
+    return groups.map(g => `<section class="group" id="g-${esc(g.key)}" tabindex="-1">
+      <h3 class="group-title">${esc(g.label)}<span class="count">${plural(g.items.length, 'title')}</span></h3>
       <div class="grid">${g.items.map(it => cardHTML(it, { meta: it.date ? shortDate(it.date) : it.meta })).join('')}</div>
     </section>`).join('');
+  }
+
+  /** Chip buttons that scroll to each group. */
+  function jumpHTML(groups) {
+    if (groups.length < 2) return '';
+    return `<nav class="jump" aria-label="Jump to a section">${groups.map(g =>
+      `<button class="jchip" type="button" data-jump="g-${esc(g.key)}">${esc(g.label)} <b>${g.items.length}</b></button>`).join('')}</nav>`;
+  }
+
+  function genreChipsHTML(items) {
+    const counts = new Map();
+    items.forEach(it => genresOf(it).forEach(g => counts.set(g, (counts.get(g) || 0) + 1)));
+    if (!counts.size) return '';
+    const list = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const chip = (val, label, n) => `<button class="gchip" type="button" data-genre="${esc(val)}" aria-pressed="${(state.genre || '') === val}">${esc(label)}${n != null ? ` <span>${n}</span>` : ''}</button>`;
+    return `<div class="gchips" role="group" aria-label="Filter by genre">${chip('', 'All genres')}${list.map(([g, n]) => chip(g, g, n)).join('')}</div>`;
+  }
+
+  function groupBySwitchHTML() {
+    const opts = [['category', 'Category'], ['week', 'Week'], ['service', 'Service']];
+    return `<div class="seg" role="group" aria-label="Group titles by">${opts.map(([k, l]) =>
+      `<button class="seg-btn" type="button" data-groupby="${k}" aria-pressed="${state.groupBy === k}">${l}</button>`).join('')}</div>`;
+  }
+
+  /** Look up genres/language on TMDb for items the data doesn't describe yet. Resolves true if anything changed. */
+  async function fillMissingInfo(items) {
+    if (!TMDB.hasToken()) return false;
+    const todo = items.filter(it => !it.genres || !it.lang);
+    if (!todo.length) return false;
+    let changed = false;
+    await Promise.all(todo.map(async it => {
+      const r = await TMDB.lookup(it).catch(() => null);
+      if (!r) return;
+      if (!it.genres && r.genres && r.genres.length) { it.genres = r.genres; changed = true; }
+      if (!it.lang && r.lang) { it.lang = r.lang; changed = true; }
+    }));
+    return changed;
   }
 
   // ---------------------------------------------------------------- views
@@ -293,23 +387,35 @@
       <section class="month-section" aria-labelledby="monthTitle" id="monthSection">
         <div class="row-head">
           <div>
-            <h2 class="row-title" id="monthTitle">Everything this month</h2>
-            <p class="row-sub">${esc(monthLabel(ym))}</p>
+            <h2 class="row-title" id="monthTitle">Everything in ${esc(monthName(ym))}</h2>
           </div>
-          <a class="link-btn" href="#/month/${ym}">Open month ${ICON_RIGHT.replace('<svg', '<svg width="16" height="16"')}</a>
+          <a class="link-btn" href="#/month/${ym}">Browse the month ${ICON_RIGHT.replace('<svg', '<svg width="16" height="16"')}</a>
         </div>
         <div id="monthBody"><p class="muted">Loading…</p></div>
       </section>
     </div>`;
     hydrate(view);
 
-    const items = (await monthItems(ym)).filter(byTab);
+    const all = await monthItems(ym);
     if (rid !== state.renderId) return;
-    const body = $('#monthBody', view);
-    body.innerHTML = items.length
-      ? `${countChips(items)}${monthGroupsHTML(items)}`
-      : `<p class="empty">Nothing for ${esc(monthName(ym))} in this category yet.</p>`;
-    hydrate(body);
+    const drawMonth = () => {
+      const items = all.filter(byTab);
+      const body = $('#monthBody', view);
+      if (!body) return;
+      const groups = groupItems(items, 'category');
+      body.innerHTML = groups.length
+        ? `<p class="row-sub">${plural(items.length, 'title')} in ${groups.length} categories</p>` + groups.map(g => `<section class="row" aria-labelledby="mr-${g.key}">
+            <div class="row-head">
+              <h3 class="row-title" id="mr-${g.key}">${esc(g.label)} <span class="row-count">${g.items.length}</span></h3>
+              <a class="link-btn" href="#/month/${ym}/${g.key}" aria-label="See all ${g.items.length} in ${esc(g.label)}">See all ${ICON_RIGHT.replace('<svg', '<svg width="16" height="16"')}</a>
+            </div>
+            <div class="scroller">${g.items.slice(0, 20).map(it => cardHTML(it, { meta: it.date ? shortDate(it.date) : it.meta })).join('')}</div>
+          </section>`).join('')
+        : `<p class="empty">Nothing for ${esc(monthName(ym))} in this category yet.</p>`;
+      hydrate(body);
+    };
+    drawMonth();
+    if (await fillMissingInfo(all) && rid === state.renderId) drawMonth();
   }
 
   function viewCalendar(view) {
@@ -375,31 +481,52 @@
     hydrate(view);
   }
 
-  async function viewMonth(view, rid, ym) {
+  async function viewMonth(view, rid, ym, focus) {
     if (!/^\d{4}-\d{2}$/.test(ym || '')) ym = weekMonth(state.weekId);
+    if (focus && GROUP_BY_KEY[focus]) { state.groupBy = 'category'; state.genre = ''; }
     view.innerHTML = `<div class="wrap"><div class="page-head"><h1 class="page-title">${esc(monthLabel(ym))}</h1><p class="page-sub">Loading…</p></div></div>`;
     const allMonth = await monthItems(ym);
     if (rid !== state.renderId) return;
-    const items = allMonth.filter(byTab);
     const d = parseDate(ym + '-01');
     const prev = iso(new Date(d.getFullYear(), d.getMonth() - 1, 1)).slice(0, 7);
     const next = iso(new Date(d.getFullYear(), d.getMonth() + 1, 1)).slice(0, 7);
-    view.innerHTML = `<div class="wrap">
-      <div class="page-head">
-        <a class="link-btn" href="#/year/${ym.slice(0, 4)}">${ICON_LEFT.replace('<svg', '<svg width="16" height="16"')} ${ym.slice(0, 4)}</a>
-        <div class="page-nav">
-          <h1 class="page-title">Everything in ${esc(monthLabel(ym))}</h1>
-          <div class="pager">
-            <a class="icon-btn" href="#/month/${prev}" aria-label="Previous month, ${esc(monthLabel(prev))}">${ICON_LEFT}</a>
-            <a class="icon-btn" href="#/month/${next}" aria-label="Next month, ${esc(monthLabel(next))}">${ICON_RIGHT}</a>
+
+    const draw = () => {
+      const inTab = allMonth.filter(byTab);
+      if (state.genre && !inTab.some(it => genresOf(it).includes(state.genre))) state.genre = '';
+      const items = state.genre ? inTab.filter(it => genresOf(it).includes(state.genre)) : inTab;
+      const groups = groupItems(items, state.groupBy);
+      const showing = [state.tab !== 'all' ? CAT_LABEL[state.tab] : '', state.genre].filter(Boolean).join(' · ');
+      view.innerHTML = `<div class="wrap">
+        <div class="page-head">
+          <a class="link-btn" href="#/year/${ym.slice(0, 4)}">${ICON_LEFT.replace('<svg', '<svg width="16" height="16"')} ${ym.slice(0, 4)}</a>
+          <div class="page-nav">
+            <h1 class="page-title">Everything in ${esc(monthLabel(ym))}</h1>
+            <div class="pager">
+              <a class="icon-btn" href="#/month/${prev}" aria-label="Previous month, ${esc(monthLabel(prev))}">${ICON_LEFT}</a>
+              <a class="icon-btn" href="#/month/${next}" aria-label="Next month, ${esc(monthLabel(next))}">${ICON_RIGHT}</a>
+            </div>
           </div>
+          <p class="page-sub" role="status">${plural(allMonth.length, 'title')}${showing ? ` · showing ${items.length} in ${esc(showing)}` : ''}</p>
         </div>
-        <p class="page-sub">${allMonth.length} title${allMonth.length === 1 ? '' : 's'}${state.tab !== 'all' ? ` · showing ${items.length} in ${CAT_LABEL[state.tab]}` : ''}</p>
-        ${allMonth.length ? countChips(allMonth) : ''}
-      </div>
-      ${items.length ? monthGroupsHTML(items) : `<div class="empty"><strong>Nothing here yet</strong>Add a week file or <code>data/months/${esc(ym)}.json</code> to fill this month. See the README.</div>`}
-    </div>`;
-    hydrate(view);
+        ${allMonth.length ? `<div class="browse-bar">
+          <div class="browse-row"><span class="browse-label" aria-hidden="true">Group by</span>${groupBySwitchHTML()}</div>
+          ${genreChipsHTML(inTab)}
+          ${jumpHTML(groups)}
+        </div>` : ''}
+        ${items.length ? groupsHTML(groups) : `<div class="empty"><strong>Nothing here yet</strong>Add a week file or <code>data/months/${esc(ym)}.json</code> to fill this month. See the README.</div>`}
+      </div>`;
+      hydrate(view);
+    };
+    state.redrawMonth = draw;
+    draw();
+    if (focus) {
+      const el = document.getElementById('g-' + focus);
+      if (el) { el.scrollIntoView({ block: 'start' }); el.focus({ preventScroll: true }); }
+    }
+    if (await fillMissingInfo(allMonth) && rid === state.renderId) {
+      const y = window.scrollY; draw(); window.scrollTo(0, y);
+    }
   }
 
   function viewWatchlist(view) {
@@ -556,7 +683,7 @@
     const pool = [...weekItems(state.week), ...(await loadAll())];
     const seen = new Set();
     const hits = pool.filter(it => {
-      const hay = `${it.title} ${it.badge || ''} ${it.meta || ''}`.toLowerCase();
+      const hay = `${it.title} ${it.badge || ''} ${it.meta || ''} ${genresOf(it).join(' ')}`.toLowerCase();
       const k = keyOf(it) + '@' + (it.date || '');
       if (!hay.includes(q) || seen.has(k)) return false;
       seen.add(k); return true;
@@ -616,13 +743,14 @@
   }
 
   function parseRoute() {
-    const [name = 'home', arg] = location.hash.replace(/^#\/?/, '').split('/');
-    return { name: ['home', 'calendar', 'year', 'month', 'watchlist', 'radar'].includes(name) ? name : 'home', arg };
+    const [name = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '').split('/');
+    return { name: ['home', 'calendar', 'year', 'month', 'watchlist', 'radar'].includes(name) ? name : 'home', arg, arg2 };
   }
 
   async function render() {
-    const { name, arg } = parseRoute();
-    const changed = name !== state.route;
+    const { name, arg, arg2 } = parseRoute();
+    const changed = name !== state.route || location.hash !== state.lastHash;
+    state.lastHash = location.hash;
     state.route = name;
     const rid = ++state.renderId;
     const view = $('#view');
@@ -636,14 +764,14 @@
       if (name === 'home') await viewHome(view, rid);
       else if (name === 'calendar') viewCalendar(view);
       else if (name === 'year') await viewYear(view, rid, arg);
-      else if (name === 'month') await viewMonth(view, rid, arg);
+      else if (name === 'month') await viewMonth(view, rid, arg, arg2);
       else if (name === 'watchlist') viewWatchlist(view);
       else if (name === 'radar') await viewRadar(view, rid);
     } catch (e) {
       console.error(e);
       view.innerHTML = `<div class="wrap"><p class="empty"><strong>Something went wrong</strong>${esc(e.message)}</p></div>`;
     }
-    if (changed) { window.scrollTo(0, 0); }
+    if (changed && !(name === 'month' && arg2)) { window.scrollTo(0, 0); }
   }
 
   async function selectWeek(id) {
@@ -655,7 +783,7 @@
 
   // ---------------------------------------------------------------- events
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-open],[data-action],[data-tab],[data-scroll],[data-close]');
+    const t = e.target.closest('[data-open],[data-action],[data-tab],[data-scroll],[data-close],[data-groupby],[data-genre],[data-jump]');
     if (!t) return;
     if (t.dataset.open) {
       const it = registry.get(t.dataset.open);
@@ -675,6 +803,20 @@
     } else if (t.dataset.scroll) {
       const sc = t.closest('.row').querySelector('.scroller');
       sc.scrollBy({ left: Number(t.dataset.scroll) * sc.clientWidth * 0.85, behavior: 'smooth' });
+    } else if (t.dataset.groupby) {
+      state.groupBy = t.dataset.groupby;
+      try { localStorage.setItem('rr:groupBy', state.groupBy); } catch { /* ignore */ }
+      if (state.redrawMonth) state.redrawMonth();
+    } else if (t.hasAttribute('data-genre')) {
+      state.genre = t.dataset.genre;
+      if (state.redrawMonth) {
+        state.redrawMonth();
+        const chip = document.querySelector(`.gchip[data-genre="${CSS.escape(state.genre)}"]`);
+        if (chip) { chip.focus({ preventScroll: true }); chip.scrollIntoView({ block: 'nearest', inline: 'center' }); }
+      }
+    } else if (t.dataset.jump) {
+      const el = document.getElementById(t.dataset.jump);
+      if (el) { el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); el.focus({ preventScroll: true }); }
     } else if (t.hasAttribute('data-close')) {
       t.closest('dialog').close();
     }

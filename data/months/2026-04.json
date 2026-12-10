@@ -12,7 +12,15 @@
       "date": "2026-04-01",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1226863
+      "tmdbId": 1226863,
+      "genres": [
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "lang": "en"
     },
     {
       "title": "Michael",
@@ -23,7 +31,12 @@
       "date": "2026-04-24",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 936075
+      "tmdbId": 936075,
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "lang": "en"
     }
   ]
 }

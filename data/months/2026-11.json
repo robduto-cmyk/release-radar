@@ -12,7 +12,13 @@
       "date": "2026-11-20",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1300968
+      "tmdbId": 1300968,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "lang": "en"
     },
     {
       "title": "Hexed",
@@ -23,7 +29,15 @@
       "date": "2026-11-25",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1538497
+      "tmdbId": 1538497,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "lang": "en"
     }
   ]
 }

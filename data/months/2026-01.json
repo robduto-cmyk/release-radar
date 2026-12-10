@@ -12,7 +12,13 @@
       "date": "2026-01-09",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 840464
+      "tmdbId": 840464,
+      "genres": [
+        "Adventure",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     },
     {
       "title": "Primate",
@@ -23,7 +29,12 @@
       "date": "2026-01-09",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1315303
+      "tmdbId": 1315303,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "lang": "en"
     },
     {
       "title": "28 Years Later: The Bone Temple",
@@ -34,7 +45,13 @@
       "date": "2026-01-16",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1272837
+      "tmdbId": 1272837,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     },
     {
       "title": "Send Help",
@@ -44,7 +61,13 @@
       "meta": "In theaters · Fri Jan 30",
       "date": "2026-01-30",
       "category": "theaters",
-      "tmdbId": 1198994
+      "tmdbId": 1198994,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Comedy"
+      ],
+      "lang": "en"
     }
   ]
 }

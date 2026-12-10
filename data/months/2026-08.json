@@ -12,7 +12,14 @@
       "date": "2026-08-28",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1204680
+      "tmdbId": 1204680,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "lang": "en"
     }
   ]
 }

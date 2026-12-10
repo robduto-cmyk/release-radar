@@ -15,7 +15,13 @@
     "date": "2026-12-11",
     "category": "theaters",
     "meta": "Limited · Fri Dec 11",
-    "tmdbId": 1391239
+    "tmdbId": 1391239,
+    "genres": [
+      "Music",
+      "Comedy",
+      "Drama"
+    ],
+    "lang": "en"
   },
   "rows": [
     {
@@ -33,7 +39,13 @@
           "meta": "Limited · Fri Dec 11",
           "date": "2026-12-11",
           "category": "theaters",
-          "tmdbId": 1391239
+          "tmdbId": 1391239,
+          "genres": [
+            "Music",
+            "Comedy",
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "Clarissa",
@@ -43,7 +55,11 @@
           "meta": "Limited · Fri Dec 11 · Cannes",
           "date": "2026-12-11",
           "category": "theaters",
-          "tmdbId": 1630464
+          "tmdbId": 1630464,
+          "genres": [
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "The Murder of JonBenét Ramsey",
@@ -53,7 +69,12 @@
           "meta": "Limited series · Thu Dec 10",
           "date": "2026-12-10",
           "category": "tv",
-          "tmdbId": 270596
+          "tmdbId": 270596,
+          "genres": [
+            "Drama",
+            "Crime"
+          ],
+          "lang": "en"
         },
         {
           "title": "Only Murders in the Building",
@@ -63,7 +84,13 @@
           "meta": "Season 6 · Tue Dec 8",
           "date": "2026-12-08",
           "category": "tv",
-          "tmdbId": 107113
+          "tmdbId": 107113,
+          "genres": [
+            "Comedy",
+            "Mystery",
+            "Crime"
+          ],
+          "lang": "en"
         },
         {
           "title": "The Odyssey",
@@ -73,7 +100,13 @@
           "meta": "IMAX re-release · Fri Dec 11",
           "date": "2026-12-11",
           "category": "theaters",
-          "tmdbId": 1368337
+          "tmdbId": 1368337,
+          "genres": [
+            "Adventure",
+            "Action",
+            "Fantasy"
+          ],
+          "lang": "en"
         }
       ]
     },
@@ -91,7 +124,12 @@
           "badge": "Angel Studios",
           "meta": "Wide · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1408207
+          "tmdbId": 1408207,
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "lang": "en"
         },
         {
           "title": "George Michael: The Faith Tour",
@@ -100,7 +138,12 @@
           "badge": "Bleecker Street",
           "meta": "Wide · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1649403
+          "tmdbId": 1649403,
+          "genres": [
+            "Music",
+            "Documentary"
+          ],
+          "lang": "en"
         },
         {
           "title": "Elsinore",
@@ -109,7 +152,11 @@
           "badge": "Focus",
           "meta": "Expands wide · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1599230
+          "tmdbId": 1599230,
+          "genres": [
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "The Odyssey",
@@ -118,7 +165,13 @@
           "badge": "Universal",
           "meta": "IMAX & 70mm re-release · Fri",
           "date": "2026-12-11",
-          "tmdbId": 1368337
+          "tmdbId": 1368337,
+          "genres": [
+            "Adventure",
+            "Action",
+            "Fantasy"
+          ],
+          "lang": "en"
         },
         {
           "title": "Project Hail Mary",
@@ -127,7 +180,12 @@
           "badge": "Amazon MGM",
           "meta": "IMAX & 70mm re-release · Fri",
           "date": "2026-12-11",
-          "tmdbId": 687163
+          "tmdbId": 687163,
+          "genres": [
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "lang": "en"
         }
       ]
     },
@@ -145,7 +203,13 @@
           "badge": "A24",
           "meta": "Limited · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1391239
+          "tmdbId": 1391239,
+          "genres": [
+            "Music",
+            "Comedy",
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "Clarissa",
@@ -154,7 +218,11 @@
           "badge": "Neon",
           "meta": "Oscar-qualifying run · Fri",
           "date": "2026-12-11",
-          "tmdbId": 1630464
+          "tmdbId": 1630464,
+          "genres": [
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "Bunker",
@@ -162,7 +230,12 @@
           "year": 2026,
           "badge": "Sony Pictures Classics",
           "meta": "Oscar-qualifying run",
-          "tmdbId": 1473784
+          "tmdbId": 1473784,
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "lang": "en"
         },
         {
           "title": "Rose",
@@ -170,7 +243,13 @@
           "year": 2026,
           "badge": "MUBI",
           "meta": "Limited release",
-          "tmdbId": 1176962
+          "tmdbId": 1176962,
+          "genres": [
+            "Drama",
+            "History",
+            "War"
+          ],
+          "lang": "de"
         },
         {
           "title": "Ink",
@@ -178,7 +257,12 @@
           "year": 2026,
           "badge": "Netflix",
           "meta": "Limited release",
-          "tmdbId": 1532610
+          "tmdbId": 1532610,
+          "genres": [
+            "Drama",
+            "History"
+          ],
+          "lang": "en"
         },
         {
           "title": "Killing Castro",
@@ -186,7 +270,12 @@
           "year": 2026,
           "badge": "Lionsgate",
           "meta": "Limited release",
-          "tmdbId": 1213643
+          "tmdbId": 1213643,
+          "genres": [
+            "Drama",
+            "History"
+          ],
+          "lang": "en"
         },
         {
           "title": "As Good as Dead 2",
@@ -194,7 +283,11 @@
           "year": 2026,
           "badge": "Samuel Goldwyn",
           "meta": "Limited release",
-          "tmdbId": 1824565
+          "tmdbId": 1824565,
+          "genres": [
+            "Action"
+          ],
+          "lang": "en"
         }
       ]
     },
@@ -212,7 +305,12 @@
           "badge": "Netflix",
           "meta": "Netflix · Mon Dec 7",
           "date": "2026-12-07",
-          "tmdbId": 1455079
+          "tmdbId": 1455079,
+          "genres": [
+            "Romance",
+            "Comedy"
+          ],
+          "lang": "en"
         },
         {
           "title": "The Baddest Speechwriter of All",
@@ -221,7 +319,11 @@
           "badge": "Netflix",
           "meta": "Documentary · Tue Dec 8",
           "date": "2026-12-08",
-          "tmdbId": 1601652
+          "tmdbId": 1601652,
+          "genres": [
+            "Documentary"
+          ],
+          "lang": "en"
         },
         {
           "title": "Permafrost",
@@ -230,7 +332,13 @@
           "badge": "Netflix",
           "meta": "Netflix · Thu Dec 10",
           "date": "2026-12-10",
-          "tmdbId": 1625106
+          "tmdbId": 1625106,
+          "genres": [
+            "Drama",
+            "Comedy",
+            "Action"
+          ],
+          "lang": "sv"
         },
         {
           "title": "Bad Day",
@@ -239,7 +347,12 @@
           "badge": "Netflix",
           "meta": "Netflix · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1515392
+          "tmdbId": 1515392,
+          "genres": [
+            "Comedy",
+            "Action"
+          ],
+          "lang": "en"
         },
         {
           "title": "In Waves",
@@ -248,7 +361,13 @@
           "badge": "Netflix",
           "meta": "Netflix · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 947502
+          "tmdbId": 947502,
+          "genres": [
+            "Animation",
+            "Romance",
+            "Drama"
+          ],
+          "lang": "fr"
         },
         {
           "title": "Proxies",
@@ -257,7 +376,11 @@
           "badge": "Netflix",
           "meta": "Netflix · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1623160
+          "tmdbId": 1623160,
+          "genres": [
+            "Thriller"
+          ],
+          "lang": "es"
         },
         {
           "title": "Jean-Michel Basquiat",
@@ -266,7 +389,11 @@
           "badge": "Netflix",
           "meta": "Documentary · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1158642
+          "tmdbId": 1158642,
+          "genres": [
+            "Documentary"
+          ],
+          "lang": "en"
         },
         {
           "title": "Practical Magic 2",
@@ -275,7 +402,13 @@
           "badge": "HBO Max",
           "meta": "HBO Max · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1302904
+          "tmdbId": 1302904,
+          "genres": [
+            "Romance",
+            "Fantasy",
+            "Comedy"
+          ],
+          "lang": "en"
         },
         {
           "title": "the eternal sunshine tour",
@@ -284,7 +417,11 @@
           "badge": "Peacock",
           "meta": "Concert film · Sat Dec 12",
           "date": "2026-12-12",
-          "tmdbId": 1841136
+          "tmdbId": 1841136,
+          "genres": [
+            "Music"
+          ],
+          "lang": "en"
         }
       ]
     },
@@ -302,7 +439,11 @@
           "badge": "Sundance Now",
           "meta": "Sundance Now · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1398655
+          "tmdbId": 1398655,
+          "genres": [
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "Just Play Dead",
@@ -311,7 +452,12 @@
           "badge": "Hulu",
           "meta": "Hulu · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 1480574
+          "tmdbId": 1480574,
+          "genres": [
+            "Thriller",
+            "Crime"
+          ],
+          "lang": "en"
         }
       ]
     },
@@ -329,7 +475,13 @@
           "badge": "HBO",
           "meta": "New season · Mon Dec 7",
           "date": "2026-12-07",
-          "tmdbId": 72748
+          "tmdbId": 72748,
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "lang": "en"
         },
         {
           "title": "Only Murders in the Building",
@@ -338,7 +490,13 @@
           "badge": "Hulu",
           "meta": "Season 6 · Tue Dec 8",
           "date": "2026-12-08",
-          "tmdbId": 107113
+          "tmdbId": 107113,
+          "genres": [
+            "Comedy",
+            "Mystery",
+            "Crime"
+          ],
+          "lang": "en"
         },
         {
           "title": "The Elite: Army Rangers",
@@ -347,7 +505,11 @@
           "badge": "Paramount+",
           "meta": "Premiere · Tue Dec 8",
           "date": "2026-12-08",
-          "tmdbId": 341792
+          "tmdbId": 341792,
+          "genres": [
+            "Documentary"
+          ],
+          "lang": "en"
         },
         {
           "title": "Maxton Hall",
@@ -356,7 +518,11 @@
           "badge": "Prime Video",
           "meta": "Season 3 · Wed Dec 9",
           "date": "2026-12-09",
-          "tmdbId": 250670
+          "tmdbId": 250670,
+          "genres": [
+            "Drama"
+          ],
+          "lang": "de"
         },
         {
           "title": "The Murder of JonBenét Ramsey",
@@ -365,7 +531,12 @@
           "badge": "Netflix",
           "meta": "Limited series · Thu Dec 10",
           "date": "2026-12-10",
-          "tmdbId": 270596
+          "tmdbId": 270596,
+          "genres": [
+            "Drama",
+            "Crime"
+          ],
+          "lang": "en"
         },
         {
           "title": "Mix Tape",
@@ -374,7 +545,11 @@
           "badge": "AMC+",
           "meta": "Premiere · Thu Dec 10",
           "date": "2026-12-10",
-          "tmdbId": 286056
+          "tmdbId": 286056,
+          "genres": [
+            "Drama"
+          ],
+          "lang": "en"
         },
         {
           "title": "The Game Awards",
@@ -383,7 +558,12 @@
           "badge": "Disney+",
           "meta": "Live · Thu Dec 10",
           "date": "2026-12-10",
-          "tmdbId": 203296
+          "tmdbId": 203296,
+          "genres": [
+            "Reality",
+            "Talk"
+          ],
+          "lang": "en"
         },
         {
           "title": "Timberlake",
@@ -392,7 +572,11 @@
           "badge": "Apple TV",
           "meta": "2 episodes · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 343253
+          "tmdbId": 343253,
+          "genres": [
+            "Documentary"
+          ],
+          "lang": "en"
         },
         {
           "title": "Tantara",
@@ -401,7 +585,12 @@
           "badge": "Netflix",
           "meta": "Part 1 · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 256726
+          "tmdbId": 256726,
+          "genres": [
+            "Drama",
+            "War"
+          ],
+          "lang": "ko"
         },
         {
           "title": "Percy Jackson and the Olympians",
@@ -410,7 +599,16 @@
           "badge": "Disney+",
           "meta": "Season 3 finale · Fri Dec 11",
           "date": "2026-12-11",
-          "tmdbId": 103540
+          "tmdbId": 103540,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi",
+            "Fantasy",
+            "Drama",
+            "Family"
+          ],
+          "lang": "en"
         }
       ]
     },
@@ -433,7 +631,13 @@
           "date": "2026-12-18",
           "category": "theaters",
           "tmdbId": 1003596,
-          "highlight": true
+          "highlight": true,
+          "genres": [
+            "Sci-Fi",
+            "Action",
+            "Adventure"
+          ],
+          "lang": "en"
         },
         {
           "title": "Dune: Part Three",
@@ -444,7 +648,12 @@
           "date": "2026-12-18",
           "category": "theaters",
           "tmdbId": 1170608,
-          "highlight": true
+          "highlight": true,
+          "genres": [
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "lang": "en"
         },
         {
           "title": "Jumanji: Open World",
@@ -454,7 +663,13 @@
           "meta": "In theaters Fri Dec 25",
           "date": "2026-12-25",
           "category": "theaters",
-          "tmdbId": 1260649
+          "tmdbId": 1260649,
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Fantasy"
+          ],
+          "lang": "en"
         },
         {
           "title": "Harry Potter",
@@ -464,7 +679,14 @@
           "meta": "Series premiere · Fri Dec 25",
           "date": "2026-12-25",
           "category": "tv",
-          "tmdbId": 224377
+          "tmdbId": 224377,
+          "genres": [
+            "Sci-Fi",
+            "Fantasy",
+            "Action",
+            "Adventure"
+          ],
+          "lang": "en"
         },
         {
           "title": "Artificial",
@@ -474,7 +696,13 @@
           "meta": "Limited · Fri Dec 25",
           "date": "2026-12-25",
           "category": "theaters",
-          "tmdbId": 1492198
+          "tmdbId": 1492198,
+          "genres": [
+            "History",
+            "Drama",
+            "Comedy"
+          ],
+          "lang": "en"
         }
       ]
     }

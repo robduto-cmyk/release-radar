@@ -4,7 +4,7 @@ window.TMDB = (() => {
   'use strict';
   const API = 'https://api.themoviedb.org/3';
   const IMG = 'https://image.tmdb.org/t/p/';
-  const PREFIX = 'rr:tmdb:v1:';
+  const PREFIX = 'rr:tmdb:v2:';
   const DAY = 24 * 60 * 60 * 1000;
   const TTL_HIT = 30 * DAY;     // found a match
   const TTL_MISS = 2 * DAY;     // nothing found yet (new titles get added to TMDb over time)
@@ -80,8 +80,32 @@ window.TMDB = (() => {
     return pool.map((r, i) => ({ r, s: score(r), i })).sort((a, b) => b.s - a.s || a.i - b.i)[0].r;
   }
 
+  // TMDb genre ids (movie + TV lists), folded into one set of names for filtering.
+  const GENRE_IDS = {
+    28: 'Action', 12: 'Adventure', 16: 'Animation', 35: 'Comedy', 80: 'Crime', 99: 'Documentary',
+    18: 'Drama', 10751: 'Family', 14: 'Fantasy', 36: 'History', 27: 'Horror', 10402: 'Music',
+    9648: 'Mystery', 10749: 'Romance', 878: 'Sci-Fi', 10770: 'TV Movie', 53: 'Thriller', 10752: 'War',
+    37: 'Western', 10759: 'Action & Adventure', 10762: 'Kids', 10763: 'News', 10764: 'Reality',
+    10765: 'Sci-Fi & Fantasy', 10766: 'Soap', 10767: 'Talk', 10768: 'War & Politics',
+  };
+  const SPLIT = {
+    'Action & Adventure': ['Action', 'Adventure'], 'Sci-Fi & Fantasy': ['Sci-Fi', 'Fantasy'],
+    'War & Politics': ['War'], 'Science Fiction': ['Sci-Fi'], 'Kids': ['Family'], 'TV Movie': [],
+  };
+  function normalizeGenres(list) {
+    const out = [];
+    for (const g of list || []) {
+      const name = typeof g === 'number' ? GENRE_IDS[g] : (g && g.name) || g;
+      if (!name) continue;
+      for (const n of SPLIT[name] || [name]) if (!out.includes(n)) out.push(n);
+    }
+    return out;
+  }
+
   function slim(r, type) {
     return {
+      genres: normalizeGenres(r.genres || r.genre_ids),
+      lang: r.original_language || null,
       id: r.id, type,
       title: r.title || r.name,
       poster: r.poster_path || null,
@@ -146,7 +170,7 @@ window.TMDB = (() => {
         seasons: d.number_of_seasons || null,
         episodes: d.number_of_episodes || null,
         status: d.status || null,
-        genres: (d.genres || []).map(g => g.name),
+        genres: normalizeGenres(d.genres),
         nextEpisode: ne ? { date: ne.air_date, season: ne.season_number, episode: ne.episode_number } : null,
         lastAir: d.last_air_date || null,
       };
@@ -164,7 +188,7 @@ window.TMDB = (() => {
   return {
     setToken: t => { token = t || null; },
     hasToken: () => !!token,
-    lookup, details, checkToken, clearCache,
+    lookup, details, checkToken, clearCache, normalizeGenres,
     img: (path, size = 'w342') => (path ? IMG + size + path : null),
     pageUrl: r => (r ? `https://www.themoviedb.org/${r.type}/${r.id}` : null),
   };

@@ -7,6 +7,7 @@ It's a static site: `index.html`, two small JS files, a stylesheet and a `data/`
 | Phone | Desktop |
 |---|---|
 | ![Home on a phone](docs/screenshot-phone-home.png) | ![Home on desktop](docs/screenshot-desktop-home.png) |
+| ![Month page on a phone](docs/screenshot-phone-month.png) | ![Month page on desktop](docs/screenshot-desktop-month.png) |
 | ![Year view on a phone](docs/screenshot-phone-year.png) | ![Year view on desktop](docs/screenshot-desktop-year.png) |
 
 ## What's in it
@@ -21,7 +22,20 @@ It's a static site: `index.html`, two small JS files, a stylesheet and a `data/`
   - **Year:** all 12 months at a glance. Tap a month to open its full page, "Everything in December 2026", with previous and next arrows.
   - **Watchlist:** saved titles, stored in `localStorage`.
   - **Radar:** everything dated in the next four months.
-- **Search:** finds titles, studios and services across every week and month.
+- **Search:** finds titles, studios, services and genres across every week and month.
+
+### Browsing by category
+
+Every title sits in one of three areas (Theaters, Streaming, TV) and one finer shelf:
+
+| Area | Shelves |
+|---|---|
+| Theaters | Wide in theaters · Limited & festival · International cinema · Events, concerts & re-releases |
+| Streaming | New on streaming · Rent or buy at home |
+| TV | New series · New seasons & finales · Specials & live TV |
+
+- **Home → Everything in December:** one scrolling row per shelf, each with **See all**.
+- **Month page:** group by **Category**, **Week** or **Service** (Netflix, Hulu, In theaters, Rent or buy…), filter by **genre** with the chips, and use the shelf chips to jump down the page. The Theaters / Streaming / TV tabs narrow everything further.
 
 ## 1. Get a TMDb token
 
@@ -115,6 +129,8 @@ Some ways to do that:
 | `category` | – | `theaters`, `streaming` or `tv`. Only needed in rows whose `tabs` aren't a single category, such as Top picks and On the radar. Otherwise it comes from the row. |
 | `tmdbId` | – | Pins the exact TMDb match (every seeded title already has one). Use it for generic titles like "Ink", "Rose", "Bunker" or "Bad Day". Find the number in the title's TMDb URL, e.g. `themoviedb.org/movie/12345-ink` → `12345`. After adding one, use Settings → **Clear poster cache**. |
 | `firstAirYear` | – | TV only. Filters the TV search to series that first aired that year. |
+| `format` | – | The shelf: `wide`, `limited`, `international`, `event`, `streaming`, `digital`, `premiere`, `season` or `special`. If it's missing, the app works it out from `category` and the words in `meta` (for example "Limited", "re-release", "Season 3", "Rent or buy"). Non-English films in theaters go to International automatically. |
+| `genres`, `lang` | – | Genres and original language from TMDb. `npm run enrich` fills them in, and the app looks them up itself when they're missing. |
 | `highlight` | – | `true` puts the item in its month's poster strip on the Year page. |
 
 A row's `tabs` decides where it shows. Use `all` for "This week", plus any of `theaters`, `streaming` and `tv`. A row with all four shows on every tab.
@@ -152,7 +168,7 @@ Copy this prompt, add your Monday digest under it and paste the result into `dat
 >
 > [paste digest here]
 
-Then run `npm run index` and reload.
+Then run `npm run enrich` (adds TMDb IDs, genres and language, and rebuilds the index) and reload. Check the "Pinned new TMDb matches" it prints for generic titles.
 
 ### Option B: start from last week
 
@@ -162,6 +178,15 @@ npm run new-week -- 2026-12-21   # or to a specific Monday
 ```
 
 The script moves `week`, `label`, every `date`, and day text like "Fri Dec 11" forward, then updates `data/index.json`. Then replace the titles with the new week's releases.
+
+## Scripts
+
+| Command | What it does |
+|---|---|
+| `npm start` | Serve the folder at http://localhost:3000 |
+| `npm run new-week` | Copy the newest week to the next Monday with dates rolled forward |
+| `npm run enrich` | Add `tmdbId`, `genres` and `lang` from TMDb to any title missing them (`-- --force` refreshes all) |
+| `npm run index` | Rebuild `data/index.json` and `data/bundle.js` |
 
 ## Project layout
 
@@ -175,7 +200,7 @@ data/index.json       manifest of week + month files
 data/bundle.js        generated copy of all data (for double-click opening)
 data/2026-12-07.json  a week
 data/months/*.json    optional month files
-scripts/              new-week + index helpers (Node 18+)
+scripts/              new-week, enrich and index helpers (Node 18+)
 ```
 
 ## TMDb

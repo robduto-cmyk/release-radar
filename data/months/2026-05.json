@@ -12,7 +12,12 @@
       "date": "2026-05-01",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1314481
+      "tmdbId": 1314481,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "lang": "en"
     },
     {
       "title": "Mortal Kombat II",
@@ -23,7 +28,13 @@
       "date": "2026-05-08",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 931285
+      "tmdbId": 931285,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "lang": "en"
     },
     {
       "title": "The Mandalorian and Grogu",
@@ -34,7 +45,13 @@
       "date": "2026-05-22",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1228710
+      "tmdbId": 1228710,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     }
   ]
 }

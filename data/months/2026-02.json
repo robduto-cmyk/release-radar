@@ -12,7 +12,12 @@
       "date": "2026-02-13",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1316092
+      "tmdbId": 1316092,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "lang": "en"
     },
     {
       "title": "GOAT",
@@ -23,7 +28,13 @@
       "date": "2026-02-13",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1297842
+      "tmdbId": 1297842,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "lang": "en"
     },
     {
       "title": "Crime 101",
@@ -34,7 +45,12 @@
       "date": "2026-02-13",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1171145
+      "tmdbId": 1171145,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "lang": "en"
     },
     {
       "title": "Scream 7",
@@ -44,7 +60,13 @@
       "meta": "In theaters · Fri Feb 27",
       "date": "2026-02-27",
       "category": "theaters",
-      "tmdbId": 1159559
+      "tmdbId": 1159559,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Crime"
+      ],
+      "lang": "en"
     }
   ]
 }

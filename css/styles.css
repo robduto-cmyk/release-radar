@@ -365,3 +365,37 @@ code { font-size: .9em; background: var(--surface-2); padding: 1px 5px; border-r
   padding: 10px 16px; border-radius: 10px; transition: opacity .2s, transform .2s; max-width: calc(100% - 32px);
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- Browse controls (month page) ---------- */
+.browse-bar { display: grid; gap: 10px; margin: 16px 0 4px; }
+.browse-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.browse-label { color: var(--muted); font-size: 13px; font-weight: 500; }
+.seg { display: inline-flex; padding: 3px; border-radius: 12px; background: var(--surface-2); }
+.seg-btn {
+  min-height: 44px; padding: 0 16px; border: 0; border-radius: 9px; background: transparent;
+  color: var(--muted); font-weight: 600; font-size: 14px; cursor: pointer;
+}
+.seg-btn:hover { color: var(--text); }
+.seg-btn[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.gchips, .jump {
+  display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
+  margin: 0 calc(var(--pad) * -1); padding: 2px var(--pad);
+}
+.gchips::-webkit-scrollbar, .jump::-webkit-scrollbar { display: none; }
+.gchip, .jchip {
+  flex: none; min-height: 44px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+  font-size: 14px; font-weight: 500; white-space: nowrap;
+}
+.gchip { border: 1px solid var(--line); background: transparent; color: var(--text); }
+.gchip span { color: var(--muted); font-size: 12.5px; margin-left: 2px; }
+.gchip:hover { border-color: #4a4a56; }
+.gchip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.gchip[aria-pressed="true"] span { color: var(--accent-ink); }
+.jchip { border: 0; background: var(--surface-2); color: var(--text); }
+.jchip b { color: var(--accent); font-weight: 600; margin-left: 2px; }
+.jchip:hover { background: #2c2c38; }
+.group:focus { outline: none; }
+.row-count { color: var(--muted); font: 500 14px var(--body); margin-left: 4px; }
+.month-section .row { margin: 18px 0 22px; }
+.month-section .row-title { font-size: 17px; }
+.month-section > .row-head .row-title { font-size: 22px; }

@@ -12,7 +12,13 @@
       "date": "2026-06-05",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 454639
+      "tmdbId": 454639,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     },
     {
       "title": "Toy Story 5",
@@ -23,7 +29,14 @@
       "date": "2026-06-19",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1084244
+      "tmdbId": 1084244,
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "lang": "en"
     },
     {
       "title": "Supergirl",
@@ -34,7 +47,13 @@
       "date": "2026-06-26",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1081003
+      "tmdbId": 1081003,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     }
   ]
 }

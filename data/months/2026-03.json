@@ -12,7 +12,13 @@
       "date": "2026-03-06",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1159831
+      "tmdbId": 1159831,
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Fantasy"
+      ],
+      "lang": "en"
     },
     {
       "title": "Hoppers",
@@ -23,7 +29,15 @@
       "date": "2026-03-06",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1327819
+      "tmdbId": 1327819,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     },
     {
       "title": "Project Hail Mary",
@@ -34,7 +48,12 @@
       "date": "2026-03-20",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 687163
+      "tmdbId": 687163,
+      "genres": [
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "lang": "en"
     }
   ]
 }

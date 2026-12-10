@@ -12,7 +12,13 @@
       "date": "2026-10-02",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1248832
+      "tmdbId": 1248832,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     },
     {
       "title": "The Social Reckoning",
@@ -23,7 +29,12 @@
       "date": "2026-10-09",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1281331
+      "tmdbId": 1281331,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "lang": "en"
     },
     {
       "title": "Street Fighter",
@@ -34,7 +45,12 @@
       "date": "2026-10-16",
       "category": "theaters",
       "highlight": true,
-      "tmdbId": 1153576
+      "tmdbId": 1153576,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "lang": "en"
     },
     {
       "title": "Clayface",
@@ -44,7 +60,13 @@
       "meta": "In theaters · Fri Oct 23",
       "date": "2026-10-23",
       "category": "theaters",
-      "tmdbId": 1400940
+      "tmdbId": 1400940,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     }
   ]
 }

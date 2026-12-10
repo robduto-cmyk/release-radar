@@ -1,17 +1,37 @@
 {
   "month": "2026-12",
   "label": "December 2026",
-  "note": "Built from TMDb's US release dates on 2026-12-10, alongside the week files. Titles already in a week file are left out here.",
+  "note": "Built from TMDb's US release dates on 2026-12-10, alongside the week files. Titles already in a week file are left out here. Re-releases of older films and home-video dates are left out.",
   "items": [
     {
-      "title": "Whalefall",
+      "title": "Bad Monkey",
+      "type": "tv",
+      "badge": "Apple TV",
+      "meta": "Season 2 · Tue Dec 1",
+      "date": "2026-12-01",
+      "category": "tv",
+      "tmdbId": 130853,
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Mutiny",
       "type": "movie",
-      "year": 2026,
-      "badge": "Digital",
-      "meta": "Rent or buy · Tue Dec 1",
+      "badge": "Starz",
+      "meta": "Now on Starz · Tue Dec 1",
       "date": "2026-12-01",
       "category": "streaming",
-      "tmdbId": 1255833
+      "format": "streaming",
+      "tmdbId": 1288445,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Street Fighter",
@@ -21,7 +41,27 @@
       "meta": "Rent or buy · Tue Dec 1",
       "date": "2026-12-01",
       "category": "streaming",
-      "tmdbId": 1153576
+      "tmdbId": 1153576,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Caged",
+      "type": "movie",
+      "badge": "Limited",
+      "meta": "Limited · Tue Dec 1",
+      "date": "2026-12-01",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1526383,
+      "genres": [
+        "Horror"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Trinity",
@@ -30,26 +70,43 @@
       "meta": "Series premiere · Tue Dec 1",
       "date": "2026-12-01",
       "category": "tv",
-      "tmdbId": 294607
+      "tmdbId": 294607,
+      "genres": [
+        "War",
+        "Drama",
+        "Crime"
+      ],
+      "lang": "en"
     },
     {
-      "title": "Bad Monkey",
-      "type": "tv",
-      "badge": "Apple TV",
-      "meta": "Season 2 · Tue Dec 1",
-      "date": "2026-12-01",
-      "category": "tv",
-      "tmdbId": 130853
-    },
-    {
-      "title": "The Man with the Bag",
+      "title": "Whalefall",
       "type": "movie",
       "year": 2026,
-      "badge": "Prime Video",
-      "meta": "Prime Video · Wed Dec 2",
-      "date": "2026-12-02",
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 1",
+      "date": "2026-12-01",
       "category": "streaming",
-      "tmdbId": 1137888
+      "tmdbId": 1255833,
+      "genres": [
+        "Thriller"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Cameron Winter at Carnegie Hall",
+      "type": "movie",
+      "badge": "Concert film",
+      "meta": "Concert film · Wed Dec 2",
+      "date": "2026-12-02",
+      "category": "theaters",
+      "format": "event",
+      "tmdbId": 1597242,
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "In a Holidaze",
@@ -59,17 +116,46 @@
       "meta": "Netflix · Wed Dec 2",
       "date": "2026-12-02",
       "category": "streaming",
-      "tmdbId": 1588626
+      "tmdbId": 1588626,
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "lang": "en"
     },
     {
-      "title": "The Dog Stars",
+      "title": "La Bola Negra",
+      "type": "movie",
+      "badge": "Netflix",
+      "meta": "Netflix · Wed Dec 2",
+      "date": "2026-12-02",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1422041,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "lang": "es",
+      "year": 2026
+    },
+    {
+      "title": "The Man with the Bag",
       "type": "movie",
       "year": 2026,
-      "badge": "Hulu",
-      "meta": "Hulu · Thu Dec 3",
-      "date": "2026-12-03",
+      "badge": "Prime Video",
+      "meta": "Prime Video · Wed Dec 2",
+      "date": "2026-12-02",
       "category": "streaming",
-      "tmdbId": 1384216
+      "tmdbId": 1137888,
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "lang": "en"
     },
     {
       "title": "By Any Means",
@@ -79,7 +165,13 @@
       "meta": "Paramount+ · Thu Dec 3",
       "date": "2026-12-03",
       "category": "streaming",
-      "tmdbId": 1380417
+      "tmdbId": 1380417,
+      "genres": [
+        "Crime",
+        "History",
+        "Thriller"
+      ],
+      "lang": "en"
     },
     {
       "title": "Fraggle Rock: A Holiday Gift",
@@ -89,7 +181,525 @@
       "meta": "Holiday special · Thu Dec 3",
       "date": "2026-12-03",
       "category": "streaming",
-      "tmdbId": 1801852
+      "tmdbId": 1801852,
+      "genres": [
+        "Comedy",
+        "Family",
+        "Music"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "GROTESQQQUE",
+      "type": "movie",
+      "badge": "Japanese",
+      "meta": "Limited · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1313587,
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Action",
+        "Drama"
+      ],
+      "lang": "ja",
+      "year": 2026
+    },
+    {
+      "title": "My Crazy Feminist Girlfriend",
+      "type": "movie",
+      "badge": "Netflix",
+      "meta": "Netflix · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1591961,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "lang": "ja",
+      "year": 2026
+    },
+    {
+      "title": "Prince: 3121 Las Vegas Live",
+      "type": "movie",
+      "badge": "Concert film",
+      "meta": "Concert film · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "theaters",
+      "format": "event",
+      "tmdbId": 1828745,
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Scene",
+      "type": "movie",
+      "badge": "Netflix",
+      "meta": "Netflix · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1402181,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Crime",
+        "Action"
+      ],
+      "lang": "ta",
+      "year": 2026
+    },
+    {
+      "title": "Secrets",
+      "type": "movie",
+      "badge": "Netflix",
+      "meta": "Netflix · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1616675,
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "lang": "id",
+      "year": 2026
+    },
+    {
+      "title": "The Dog Stars",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Hulu",
+      "meta": "Hulu · Thu Dec 3",
+      "date": "2026-12-03",
+      "category": "streaming",
+      "tmdbId": 1384216,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "14th",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Netflix",
+      "meta": "Netflix · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1732479,
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "A Little Dream of Me",
+      "type": "movie",
+      "badge": "Vietnamese",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1600162,
+      "genres": [
+        "Family",
+        "Romance",
+        "Music"
+      ],
+      "lang": "vi",
+      "year": 2026
+    },
+    {
+      "title": "A Long Winter",
+      "type": "movie",
+      "year": 2026,
+      "badge": "MUBI",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1534221,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Above the Below",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1198746,
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Alias Rukmini",
+      "type": "movie",
+      "badge": "Telugu",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1713050,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "lang": "te",
+      "year": 2026
+    },
+    {
+      "title": "Behemoth!",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Searchlight",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1452168,
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "De Gaulle: Liberté",
+      "type": "movie",
+      "badge": "French",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1165369,
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "lang": "fr",
+      "year": 2026
+    },
+    {
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Disney+",
+      "meta": "Disney+ · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1519780,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Eetha",
+      "type": "movie",
+      "badge": "Hindi",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1489396,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "hi",
+      "year": 2026
+    },
+    {
+      "title": "Eternal Return",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1125822,
+      "genres": [
+        "Romance",
+        "Fantasy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Flavia",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1129104,
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Family",
+        "Comedy"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Gods Don't Give Gifts",
+      "type": "movie",
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1736335,
+      "genres": [
+        "Sci-Fi",
+        "Animation"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Jagun Jagun 2 (War of Warriors)",
+      "type": "movie",
+      "badge": "Netflix",
+      "meta": "Netflix · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1860352,
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "lang": "yo",
+      "year": 2026
+    },
+    {
+      "title": "Josephine",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1299329,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Many Many Happy Returns",
+      "type": "movie",
+      "badge": "Malayalam",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1244711,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "lang": "ml",
+      "year": 2026
+    },
+    {
+      "title": "November 1963",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1287520,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Omega",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1796104,
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "One Night Only",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Peacock",
+      "meta": "Peacock · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1433367,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Ray Gunn",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 940009,
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Crime",
+        "Mystery"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Sense and Sensibility",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Peacock",
+      "meta": "Peacock · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "tmdbId": 1503762,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Designer",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1337187,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "The Fox",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1045968,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "The Friend's House Is Here",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1596282,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "The Gallerist",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "tmdbId": 1379537,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Train",
+      "type": "movie",
+      "badge": "Tamil",
+      "meta": "Limited · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1213227,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Mystery"
+      ],
+      "lang": "ta",
+      "year": 2026
+    },
+    {
+      "title": "Unholy Night",
+      "type": "movie",
+      "badge": "Shudder",
+      "meta": "Shudder · Fri Dec 4",
+      "date": "2026-12-04",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1629109,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Violent Night 2",
@@ -100,117 +710,144 @@
       "date": "2026-12-04",
       "category": "theaters",
       "tmdbId": 1078446,
-      "highlight": true
+      "highlight": true,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "lang": "en"
     },
     {
-      "title": "Behemoth!",
+      "title": "Vrushakarma",
       "type": "movie",
-      "year": 2026,
-      "badge": "Searchlight",
-      "meta": "In theaters · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "theaters",
-      "tmdbId": 1452168
-    },
-    {
-      "title": "The Gallerist",
-      "type": "movie",
-      "year": 2026,
-      "badge": "In theaters",
-      "meta": "In theaters · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "theaters",
-      "tmdbId": 1379537
-    },
-    {
-      "title": "Josephine",
-      "type": "movie",
-      "year": 2026,
-      "badge": "In theaters",
-      "meta": "In theaters · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "theaters",
-      "tmdbId": 1299329
-    },
-    {
-      "title": "Ray Gunn",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Limited",
+      "badge": "Telugu",
       "meta": "Limited · Fri Dec 4",
       "date": "2026-12-04",
       "category": "theaters",
-      "tmdbId": 940009
+      "format": "limited",
+      "tmdbId": 1395627,
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Adventure"
+      ],
+      "lang": "te",
+      "year": 2026
     },
     {
-      "title": "A Long Winter",
+      "title": "Who Killed the Banker's Widow?",
       "type": "movie",
-      "year": 2026,
-      "badge": "MUBI",
-      "meta": "Limited · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "theaters",
-      "tmdbId": 1534221
-    },
-    {
-      "title": "Eternal Return",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Limited",
-      "meta": "Limited · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "theaters",
-      "tmdbId": 1125822
-    },
-    {
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Disney+",
-      "meta": "Disney+ · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "streaming",
-      "tmdbId": 1519780
-    },
-    {
-      "title": "Sense and Sensibility",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Peacock",
-      "meta": "Peacock · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "streaming",
-      "tmdbId": 1503762
-    },
-    {
-      "title": "One Night Only",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Peacock",
-      "meta": "Peacock · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "streaming",
-      "tmdbId": 1433367
-    },
-    {
-      "title": "14th",
-      "type": "movie",
-      "year": 2026,
       "badge": "Netflix",
       "meta": "Netflix · Fri Dec 4",
       "date": "2026-12-04",
       "category": "streaming",
-      "tmdbId": 1732479
+      "format": "streaming",
+      "tmdbId": 1824685,
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "lang": "es",
+      "year": 2026
     },
     {
-      "title": "Above the Below",
+      "title": "I Want Your Sex",
       "type": "movie",
-      "year": 2026,
-      "badge": "In theaters",
-      "meta": "In theaters · Fri Dec 4",
-      "date": "2026-12-04",
-      "category": "theaters",
-      "tmdbId": 1198746
+      "badge": "HBO Max",
+      "meta": "Now on HBO Max · Sat Dec 5",
+      "date": "2026-12-05",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1288059,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Mystery"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Verity",
+      "type": "movie",
+      "badge": "MGM+",
+      "meta": "Now on MGM+ · Sat Dec 5",
+      "date": "2026-12-05",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1283515,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Batman: Knightfall Part 1",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Mon Dec 7",
+      "date": "2026-12-07",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1560520,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Lee Cronin's The Mummy",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Mon Dec 7",
+      "date": "2026-12-07",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1304313,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "NAZA",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Mon Dec 7",
+      "date": "2026-12-07",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1755291,
+      "genres": [
+        "Documentary"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Shelter",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Mon Dec 7",
+      "date": "2026-12-07",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1290821,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Clayface",
@@ -220,17 +857,30 @@
       "meta": "Rent or buy · Tue Dec 8",
       "date": "2026-12-08",
       "category": "streaming",
-      "tmdbId": 1400940
+      "tmdbId": 1400940,
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "lang": "en"
     },
     {
-      "title": "Wildwood",
+      "title": "Drummer Boy",
       "type": "movie",
-      "year": 2026,
       "badge": "Digital",
       "meta": "Rent or buy · Tue Dec 8",
       "date": "2026-12-08",
       "category": "streaming",
-      "tmdbId": 791523
+      "format": "digital",
+      "tmdbId": 1697911,
+      "genres": [
+        "War",
+        "Romance",
+        "Music"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "How to Rob a Bank",
@@ -240,7 +890,13 @@
       "meta": "Rent or buy · Tue Dec 8",
       "date": "2026-12-08",
       "category": "streaming",
-      "tmdbId": 1437511
+      "tmdbId": 1437511,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "lang": "en"
     },
     {
       "title": "Klara and the Sun",
@@ -250,7 +906,61 @@
       "meta": "Rent or buy · Tue Dec 8",
       "date": "2026-12-08",
       "category": "streaming",
-      "tmdbId": 858035
+      "tmdbId": 858035,
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Wildwood",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 8",
+      "date": "2026-12-08",
+      "category": "streaming",
+      "tmdbId": 791523,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Your Mother Your Mother Your Mother",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 8",
+      "date": "2026-12-08",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1437396,
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Castration Movie ⅗ Year of the Hyaena",
+      "type": "movie",
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1528721,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Godzilla Minus Zero",
@@ -261,7 +971,46 @@
       "date": "2026-12-11",
       "category": "theaters",
       "tmdbId": 1381071,
-      "highlight": true
+      "highlight": true,
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Action"
+      ],
+      "lang": "ja"
+    },
+    {
+      "title": "Straight Circle",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1433601,
+      "genres": [
+        "Comedy",
+        "War",
+        "Drama"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Tender Loving Care",
+      "type": "movie",
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1370191,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
@@ -271,7 +1020,77 @@
       "meta": "Limited · Fri Dec 11",
       "date": "2026-12-11",
       "category": "theaters",
-      "tmdbId": 1457866
+      "tmdbId": 1457866,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Secret Lives of Baba Segi's Wives",
+      "type": "movie",
+      "badge": "Yoruba",
+      "meta": "In theaters · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1744003,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "lang": "yo",
+      "year": 2026
+    },
+    {
+      "title": "The Spiral",
+      "type": "movie",
+      "badge": "Italian",
+      "meta": "Limited · Fri Dec 11",
+      "date": "2026-12-11",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1412795,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "lang": "it",
+      "year": 2026
+    },
+    {
+      "title": "Starlight",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Sat Dec 12",
+      "date": "2026-12-12",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1358274,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "RAYE: This Symphony May Contain Hope.",
+      "type": "movie",
+      "badge": "Concert film",
+      "meta": "Concert film · Sun Dec 13",
+      "date": "2026-12-13",
+      "category": "theaters",
+      "format": "event",
+      "tmdbId": 1832527,
+      "genres": [
+        "Music"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Girls Like Girls",
@@ -281,7 +1100,12 @@
       "meta": "Peacock · Mon Dec 14",
       "date": "2026-12-14",
       "category": "streaming",
-      "tmdbId": 1397485
+      "tmdbId": 1397485,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "lang": "en"
     },
     {
       "title": "I Play Rocky",
@@ -291,7 +1115,143 @@
       "meta": "Rent or buy · Tue Dec 15",
       "date": "2026-12-15",
       "category": "streaming",
-      "tmdbId": 1286656
+      "tmdbId": 1286656,
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Paper Tiger",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 15",
+      "date": "2026-12-15",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1381273,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "The Day She Returns",
+      "type": "movie",
+      "badge": "Korean",
+      "meta": "Limited · Tue Dec 15",
+      "date": "2026-12-15",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1498915,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "ko",
+      "year": 2026
+    },
+    {
+      "title": "Victorian Psycho",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 15",
+      "date": "2026-12-15",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1379486,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Bad Medicine",
+      "type": "movie",
+      "badge": "In theaters",
+      "meta": "In theaters · Wed Dec 16",
+      "date": "2026-12-16",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1826761,
+      "genres": [
+        "Documentary"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Scream 7",
+      "type": "movie",
+      "badge": "Prime Video",
+      "meta": "Now on Prime Video · Wed Dec 16",
+      "date": "2026-12-16",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 1159559,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Crime"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Coyote vs. Acme",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Fri Dec 18",
+      "date": "2026-12-18",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 1204680,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "La Gradiva",
+      "type": "movie",
+      "badge": "French",
+      "meta": "Limited · Fri Dec 18",
+      "date": "2026-12-18",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1154730,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "fr",
+      "year": 2026
+    },
+    {
+      "title": "Ray Gunn",
+      "type": "movie",
+      "badge": "Digital",
+      "meta": "Rent or buy · Fri Dec 18",
+      "date": "2026-12-18",
+      "category": "streaming",
+      "format": "digital",
+      "tmdbId": 940009,
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Crime",
+        "Mystery"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Passenger",
@@ -301,17 +1261,11 @@
       "meta": "Paramount+ · Mon Dec 21",
       "date": "2026-12-21",
       "category": "streaming",
-      "tmdbId": 1368314
-    },
-    {
-      "title": "The Cat in the Hat",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Digital",
-      "meta": "Rent or buy · Tue Dec 22",
-      "date": "2026-12-22",
-      "category": "streaming",
-      "tmdbId": 1117898
+      "tmdbId": 1368314,
+      "genres": [
+        "Horror"
+      ],
+      "lang": "en"
     },
     {
       "title": "Onslaught",
@@ -321,7 +1275,46 @@
       "meta": "Rent or buy · Tue Dec 22",
       "date": "2026-12-22",
       "category": "streaming",
-      "tmdbId": 1284046
+      "tmdbId": 1284046,
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Cat in the Hat",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 22",
+      "date": "2026-12-22",
+      "category": "streaming",
+      "tmdbId": 1117898,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Greatest Showdown",
+      "type": "movie",
+      "badge": "Filipino",
+      "meta": "In theaters · Tue Dec 22",
+      "date": "2026-12-22",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1726370,
+      "genres": [
+        "Comedy"
+      ],
+      "lang": "tl",
+      "year": 2026
     },
     {
       "title": "The Angry Birds Movie 3",
@@ -331,7 +1324,14 @@
       "meta": "Wide · Wed Dec 23",
       "date": "2026-12-23",
       "category": "theaters",
-      "tmdbId": 1300926
+      "tmdbId": 1300926,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "lang": "en"
     },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
@@ -341,7 +1341,29 @@
       "meta": "Netflix · Wed Dec 23",
       "date": "2026-12-23",
       "category": "streaming",
-      "tmdbId": 1457866
+      "tmdbId": 1457866,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Dada",
+      "type": "movie",
+      "badge": "Telugu",
+      "meta": "In theaters · Thu Dec 24",
+      "date": "2026-12-24",
+      "category": "theaters",
+      "format": "wide",
+      "tmdbId": 1494621,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "lang": "te",
+      "year": 2026
     },
     {
       "title": "Emily in Paris",
@@ -350,7 +1372,12 @@
       "meta": "Season 6 · Thu Dec 24",
       "date": "2026-12-24",
       "category": "tv",
-      "tmdbId": 82596
+      "tmdbId": 82596,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "lang": "en"
     },
     {
       "title": "Heart of the Beast",
@@ -360,7 +1387,42 @@
       "meta": "Rent or buy · Thu Dec 24",
       "date": "2026-12-24",
       "category": "streaming",
-      "tmdbId": 1263337
+      "tmdbId": 1263337,
+      "genres": [
+        "Adventure",
+        "Thriller"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Coward",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Limited",
+      "meta": "Limited · Fri Dec 25",
+      "date": "2026-12-25",
+      "category": "theaters",
+      "tmdbId": 1437981,
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "lang": "fr"
+    },
+    {
+      "title": "Mr. Irrelevant",
+      "type": "movie",
+      "year": 2026,
+      "badge": "In theaters",
+      "meta": "Wide · Fri Dec 25",
+      "date": "2026-12-25",
+      "category": "theaters",
+      "tmdbId": 1372443,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "en"
     },
     {
       "title": "Werwulf",
@@ -371,37 +1433,47 @@
       "date": "2026-12-25",
       "category": "theaters",
       "tmdbId": 1421903,
-      "highlight": true
+      "highlight": true,
+      "genres": [
+        "Horror",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "lang": "en"
     },
     {
-      "title": "Mr. Irrelevant",
+      "title": "The Rivals of Amziah King",
       "type": "movie",
-      "year": 2026,
-      "badge": "In theaters",
-      "meta": "Wide · Fri Dec 25",
-      "date": "2026-12-25",
-      "category": "theaters",
-      "tmdbId": 1372443
-    },
-    {
-      "title": "Coward",
-      "type": "movie",
-      "year": 2026,
-      "badge": "Limited",
-      "meta": "Limited · Fri Dec 25",
-      "date": "2026-12-25",
-      "category": "theaters",
-      "tmdbId": 1437981
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "type": "movie",
-      "year": 2026,
       "badge": "Digital",
-      "meta": "Rent or buy · Tue Dec 29",
-      "date": "2026-12-29",
+      "meta": "Rent or buy · Sun Dec 27",
+      "date": "2026-12-27",
       "category": "streaming",
-      "tmdbId": 969681
+      "format": "digital",
+      "tmdbId": 1124142,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "lang": "en",
+      "year": 2026
+    },
+    {
+      "title": "Mortal Kombat II",
+      "type": "movie",
+      "badge": "HBO Max",
+      "meta": "Now on HBO Max · Mon Dec 28",
+      "date": "2026-12-28",
+      "category": "streaming",
+      "format": "streaming",
+      "tmdbId": 931285,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "lang": "en",
+      "year": 2026
     },
     {
       "title": "Digger",
@@ -411,7 +1483,44 @@
       "meta": "Rent or buy · Tue Dec 29",
       "date": "2026-12-29",
       "category": "streaming",
-      "tmdbId": 1248832
+      "tmdbId": 1248832,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "year": 2026,
+      "badge": "Digital",
+      "meta": "Rent or buy · Tue Dec 29",
+      "date": "2026-12-29",
+      "category": "streaming",
+      "tmdbId": 969681,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Look Back",
+      "type": "movie",
+      "badge": "Japanese",
+      "meta": "Limited · Wed Dec 30",
+      "date": "2026-12-30",
+      "category": "theaters",
+      "format": "limited",
+      "tmdbId": 1591675,
+      "genres": [
+        "Drama"
+      ],
+      "lang": "ja",
+      "year": 2026
     }
   ]
 }
